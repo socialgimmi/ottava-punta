@@ -5,3 +5,4 @@ Capitolo 3||03_cap03.txt
 Capitolo 4||04_cap04.txt
 Capitolo 5||05_cap05.txt
 Capitolo 6||06_cap06.txt
+Capitolo 7||07_cap07.txt
