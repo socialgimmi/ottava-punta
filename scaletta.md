@@ -96,7 +96,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **42. Ortigia, la febbre** · Giulio · [NUOVO] · [SCRITTO] — La ferita si infetta; poche ore in un B&B, febbre. Sofia lo cura e gli racconta la leggenda della testimonianza di Salomè senza rivelarne il contenuto. Cambiamento: il legame cresce. Gancio: Giulio, nel dormiveglia, sente Sofia al telefono in maltese pronunciare il nome di Lanza.
 
-**43. In auto verso Messina** · Sofia — Mette alla prova Lanza. Gancio: «Lanza era a Mdina prima di voi.»
+**43. In auto verso Messina** · Sofia · [SCRITTO] — Mette alla prova Lanza. Gancio: «Lanza era a Mdina prima di voi.»
 
 **44. Messina** · Giulio — *Resurrezione di Lazzaro*; le sette opere = le sette punte. Gancio: «A Napoli c'è una sorpresa per lei.»
 
