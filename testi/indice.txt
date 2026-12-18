@@ -30,3 +30,4 @@ Capitolo 28||28_cap28.txt
 Capitolo 29||29_cap29.txt
 Capitolo 30||30_cap30.txt
 Capitolo 31||31_cap31.txt
+Capitolo 32||32_cap32.txt
