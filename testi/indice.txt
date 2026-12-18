@@ -46,3 +46,4 @@ Capitolo 44||44_cap44.txt
 Capitolo 45||45_cap45.txt
 Capitolo 46||46_cap46.txt
 Capitolo 47||47_cap47.txt
+Capitolo 48||48_cap48.txt

@@ -106,7 +106,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **47. Napoli, il Cerriglio** · Giulio · [NUOVO] · [SCRITTO] — Giulio cerca il vecchio restauratore che lavorò con Arturo al Pio Monte; l'uomo ricorda il «gioco» e un Arturo giovane, allegro, diverso dal padre che Giulio conosceva. Cambiamento: Giulio scopre un padre che non ha mai visto. Gancio: «Tuo padre mi disse: se un giorno viene mio figlio, digli che il settimo gesto è quello che conta.»
 
-**48. Pio Monte della Misericordia** · Giulio — Settimo enigma → Sant'Orsola. Gancio: nel cortile c'è sua madre.
+**48. Pio Monte della Misericordia** · Giulio · [SCRITTO] — Settimo enigma → Sant'Orsola. Gancio: nel cortile c'è sua madre.
 
 **49. Napoli** · Giulio — Elena, la notte del 1969, la lettera mai aperta. Gancio: «Lanza era a Mdina prima di noi. Giulio, ascoltami.»
 
