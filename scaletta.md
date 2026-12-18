@@ -66,7 +66,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **28. Grand Harbour** · Giulio · [SCRITTO] — Sofia gli medica la mano; padri e nonni. Gancio: «Dopo il forte ti porto da mio nonno.»
 
-**29. Forte Sant'Angelo, la Guva** · Giulio — Vertigini; graffito «Beati qui lugent». Gancio: la corda sparisce.
+**29. Forte Sant'Angelo, la Guva** · Giulio · [SCRITTO] — Vertigini; graffito «Beati qui lugent». Gancio: la corda sparisce.
 
 **30. La Guva** · Giulio — Risalita, colluttazione, il tesserino di Vatican Media. Gancio: «24 dicembre».
 
