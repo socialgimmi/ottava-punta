@@ -92,7 +92,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **40. Roma, Verano** · Albani · [SCRITTO] — Gancio: «Domani a quest'ora il mondo intero starà guardando.»
 
-**41. Orecchio di Dionisio** · Giulio — Acustica e arrampicata; «Lazare, veni foras». Gancio: Lanza fotografa di nascosto.
+**41. Orecchio di Dionisio** · Giulio · [SCRITTO] — Acustica e arrampicata; «Lazare, veni foras». Gancio: Lanza fotografa di nascosto.
 
 **42. Ortigia, la febbre** · Giulio · [NUOVO] — La ferita si infetta; poche ore in un B&B, febbre. Sofia lo cura e gli racconta la leggenda della testimonianza di Salomè senza rivelarne il contenuto. Cambiamento: il legame cresce. Gancio: Giulio, nel dormiveglia, sente Sofia al telefono in maltese pronunciare il nome di Lanza.
 
