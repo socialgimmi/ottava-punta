@@ -26,7 +26,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **9. Oratorio, ore 23** · Giulio · [SCRITTO] — Saverio morto ai piedi dell'altare con una croce ottagona incisa sulla mano; Giulio lo tocca; sirene; Sofia esce dal buio. Gancio: «Se resta qui, domattina l'assassino è lei. Come suo padre.»
 
-**10. La Kalsa** · Giulio — Fuga tra i vicoli, polizia e Sacrestano. Gancio: Sofia mostra la foto di suo nonno con Arturo, La Valletta, 1974.
+**10. La Kalsa** · Giulio · [IN BOZZA] — Fuga tra i vicoli, polizia e Sacrestano. Gancio: Sofia mostra la foto di suo nonno con Arturo, La Valletta, 1974.
 
 **11. Via Notarbartolo** · Giulio · [NUOVO] — Contro ogni prudenza Giulio vuole rivedere la casa dell'infanzia. Una vecchia vicina lo riconosce: Arturo era passato nell'autunno 2010, aveva chiesto di lui, aveva lasciato "una cosa per il bambino" a Elena (prepara la lettera). Cambiamento: il padre lo cercava. Gancio: lampeggianti in fondo alla via.
 

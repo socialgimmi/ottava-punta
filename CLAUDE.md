@@ -8,7 +8,7 @@ Leggilo sempre per intero all'inizio di ogni sessione, poi leggi `bibbia.md` e `
 - Fasi 1, 2 e 3 **concluse e approvate**. Siamo in **Fase 4 – Scrittura**.
 - Scena di prova approvata (voce confermata).
 - Approvati e presenti nel Manoscritto: **Prologo, Capitoli 1–9** (Capitoli 1–4 in versione ampliata).
-- **Prossimo pezzo da scrivere: Capitolo 10** (vedi `scaletta.md`).
+- **Capitolo 10 scritto, in attesa di approvazione** (`lavoro/cap10.txt`, circa 1.790 parole, nella Bozza). Dopo l'approvazione: spostarlo in `testi/`, aggiornare indice, Manoscritto e artifact, poi scrivere il **Capitolo 11**.
 - Obiettivo di lunghezza: **circa 130.000 parole** (400–450 pagine stampate): 72 capitoli + prologo + epilogo, media **circa 1.750 parole** a capitolo.
 
 ## DECISIONI PRESE DURANTE IL LAVORO (prevalgono sulle istruzioni originali in caso di dubbio)
