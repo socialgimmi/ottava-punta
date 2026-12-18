@@ -1,0 +1,99 @@
+# BIBBIA DEL LIBRO – *Il segreto dell'ottava punta*
+*Aggiornata a: Fase 4 in corso — approvati Prologo e Capitoli 1–4 (versioni ampliate). Prossimo: Capitolo 5.*
+
+## 1. Premessa e tema
+Thriller nello stile di Dan Brown, in italiano, **circa 130.000 parole** (72 capitoli + prologo + epilogo, media circa 1.750 parole). La *Natività con i santi Lorenzo e Francesco* di Caravaggio, rubata a Palermo nel 1969, ricompare intatta nel suo oratorio con un biglietto del defunto Arturo Moretti nel telaio. Sotto la pittura c'è una croce ottagona nascosta: sette punte segnano le tappe dell'ultima fuga di Caravaggio, l'ottava è vuota e indica dove il pittore nascose la testimonianza della levatrice Salomè, sottratta all'Ordine nel 1608. Il restauratore Giulio Moretti deve trovarla prima che i Vigilanti di Albani la rivelino al mondo con un attentato durante la Messa della notte di Natale a San Pietro.
+**Tema:** ciò che erediamo e ciò che scegliamo di custodire. Custodire non significa nascondere.
+
+## 2. Personaggi
+
+**Giulio Moretti** (46 anni), restauratore dell'Istituto Centrale per il Restauro di Roma.
+- Desiderio: riscattare il proprio nome, poi quello del padre. Bisogno: accettare la propria eredità.
+- Ferita: a 12 anni (1992) la madre lo porta da Palermo a Roma; a scuola, a Palermo, era "il figlio del ladro". Rigido, pedante, diffidente, solitario. Contraddizione: restaura il passato degli altri, ha cancellato il proprio.
+- Vertigini (pagano al cap. 66). Mano destra ferita dal cap. 26 fino all'epilogo. Liceo classico: legge il greco.
+- Voce: frasi brevi, lessico tecnico, ironia rivolta a se stesso; sotto stress descrive i materiali.
+- Vive solo ai Monti (troppi libri, poche sedie). Lavora alle *Sibille* di Raffaello a Santa Maria della Pace (restauro inventato), sulla Sibilla Tiburtina, guancia pulita per metà. Rito: dispone gli attrezzi sempre nello stesso ordine; i colleghi lo evitano.
+- Ha avuto una compagna per quasi tre anni (senza nome): «tratti le persone come gli affreschi, con cura infinita ma solo finché restano ferme». Filo leggero, eventualmente da riprendere con Sofia.
+- Non aveva mai visto la *Natività* dal vivo prima del cap. 3. Tornato a Palermo solo per il funerale del padre (marzo 2011, tre ore).
+- Da bambino viveva in via Notarbartolo (pavimento di graniglia, calamita a forma di Sicilia sul frigorifero, padre con la lente sull'occhio).
+- Riceveva ogni anno una cartolina di compleanno da Arturo e la chiudeva in un cassetto senza leggerla (solo dettaglio di colore).
+- Chiave degli enigmi: il «gioco dei pentimenti» insegnato dal padre, rimosso (riaffiora al cap. 8).
+- Pranzo di Natale previsto dalla madre a Monteverde.
+
+**Arturo Moretti** (1949–2011), restauratore, Custode dal 1968.
+- Figlio di un orologiaio di Novara («un orologio non si apre con le mani sudate»).
+- Nel 1969 allievo della Soprintendenza di Palermo; a settembre partecipò a un sopralluogo sulla *Natività*. Notte del 17–18 ottobre: mentì a Elena (disse di essere in laboratorio); vide arrivare un furgone con tre uomini; il terzo, alto, impermeabile chiaro, aveva la chiave e si genuflesse sulla soglia (è il padre di Albani). Sentì la tela tagliata e odore di trementina (voleva bruciarla). Entrò, lo ferì (sfregio al volto), portò via la tela arrotolata con la pittura all'esterno. Uscì all'1:15 con il sangue dell'altro sulla mano.
+- Interrogato quattro volte; perquisiti la sua stanza, il laboratorio, la casa di Elena. Un fornaio disse che il ragazzo visto uscire "somigliava". Mai incriminato né scagionato.
+- Nascose la tela in un deposito dei Custodi fuori dall'Italia. Rinforzò il margine tagliato con tela da rifodero.
+- 1993: lasciò Palermo per la Lunigiana, restaurò chiese di montagna per le diocesi. Giulio lo vide sei o sette volte dopo i 12 anni.
+- Autunno 2010: tornò segretamente a Palermo; mise il biglietto nel telaio («Giulio, adesso tocca a te leggerla. Ricordati il gioco dei pentimenti.» — stessa mano, stesso inchiostro); spedì a Elena una lettera per Giulio. Morì nel 2011, solo, in un ospedale di provincia.
+- Scrive su quaderni a quadretti; calligrafia inclinata a destra, t tagliate lunghe. Voce nelle lettere: calda, letteraria, ironica.
+
+**Sofia Camilleri** (38 anni), archivista maltese, Custode per eredità del nonno. Mente con naturalezza; diretta, sarcastica, passa all'inglese/maltese quando si arrabbia. Arco: dal dovere alla scelta; scioglie i Custodi. Vive a Sliema. Rapporto con Giulio: **resta aperto** nell'epilogo.
+
+**Fra' Corrado Albani** (63 anni), cavaliere professo, capo dei Vigilanti di San Giovanni.
+- Appartamento all'ultimo piano tra Santa Sabina e il Giardino degli Aranci (Aventino), quasi spoglio, con vista sulla cupola. Si sveglia alle 4:30, recita le Lodi; ama e non capisce il Miserere («Tibi soli peccavi»). Maglione rammendato (voto di povertà).
+- Vent'anni di diplomazia dell'Ordine (Ginevra, Beirut, "una sede di cui non parla"); voci di una "faccenda svizzera" (lo scandalo coperto). Oggi biblioteca e pellegrinaggi. Soprannome: "il Professore".
+- Nell'ingresso: foto a grandezza quasi naturale della *Decollazione* stampata a Malta; candela di cera vergine di Borgo Pio, **accesa per la prima volta il 21 dicembre**; foto del padre con cicatrice dallo zigomo sinistro all'angolo della bocca.
+- Ha riportato lui la tela a Palermo per attirare Giulio (grazie a Lanza). Ha letto tutto su Giulio, comprese le sue lettere di protesta a due soprintendenti e a un vescovo. Conta i giorni: «Tre».
+- Esito: il documento svuota il suo piano; strappa il detonatore al Sacrestano; **arrestato**.
+
+**Magg. Riccardo Lanza** (51 anni), Comando Carabinieri Tutela Patrimonio Culturale, Vigilante in segreto.
+- Alto, magro, capelli grigi corti, cappotto blu, occhi chiari; cordiale e paterno. Entrato nel Comando da tenente, il fascicolo della *Natività* fu la prima cosa che chiese di leggere; lo rilegge ogni ottobre ("ognuno ha le sue devozioni").
+- Sapeva dove trovare Giulio alle sei del mattino; si contraddice (il direttore ha fatto il nome di Giulio "per primo" / "ne ho chiamati due prima di lei").
+- Indizi: rosario con croce ottagona (cap. 12), foto inviate (capp. 27, 41), arrivo in ritardo a Mdina (cap. 36).
+- Tradisce al cap. 50; non commuta il segnale e **muore** nella regia (cap. 68). Le sue ultime parole e il suo telefono scagionano Giulio.
+
+**Secondari**
+- Saverio Lo Cascio: custode dell'oratorio (circa 70 anni), apre alle 5; «Io non ho visto niente» senza che nessuno chieda. Ha visto chi ha riportato la tela. Ucciso al cap. 9.
+- Il Sacrestano: esecutore di Albani, ex militare.
+- Ġużeppi Camilleri (89): nonno di Sofia, "il maltese" del 1969 (aveva detto ad Arturo: «Non è quello che c'è sopra che deve guardare»). Muore al cap. 36.
+- Mons. Pietro Valerio: Archivio Apostolico Vaticano, ex compagno di studi di Giulio, ambiguo, poi alleato.
+- Chiara Ruggeri: collega di Giulio all'Istituto, supporto tecnico, autrice delle scansioni.
+- Elena Moretti: madre di Giulio, vive a Monteverde; custodisce la lettera di Arturo mai aperta.
+- Tonino: custode di Santa Maria della Pace (comparsa).
+- Il vecchio cronista: oltre 70 anni, scrisse il primo articolo sul furto nel 1969 per il *Giornale di Sicilia*; riconosce Giulio davanti all'oratorio.
+- Una vecchia vicina di via Notarbartolo (cap. 11, nome da definire).
+- Un vecchio restauratore napoletano che lavorò con Arturo al Pio Monte (cap. 47, nome da definire).
+- Il Papa: di finzione, mai nominato.
+
+## 3. Fazioni (inventate)
+- **Custodi:** vogliono il documento sepolto (Arturo, Ġużeppi, Sofia).
+- **Vigilanti di San Giovanni:** vogliono la rivelazione spettacolare (fondati dal padre di Albani; Albani, Lanza, il Sacrestano).
+- L'Ordine di Malta come istituzione non è mai colpevole.
+
+## 4. Il documento
+Pergamena in greco, copia antica di un testo più vecchio, attribuita a Salomè la levatrice. Parto umanissimo in una grotta (ragazza spaventata, dolore, sangue); le ultime righe descrivono qualcosa che la donna vide e non seppe spiegare: non nega e non dimostra. In un margine, invisibile a occhio nudo, una riga di Caravaggio: la sottrasse per salvarla da chi nell'Ordine voleva bruciarla. Gerusalemme → Rodi → Malta; presa nel 1608; nascosta nel 1610 in un vano murato della Rocca di Porto Ercole; ritrovata il 24 dicembre. Destino finale: Biblioteca Vaticana + commissione internazionale, con le scansioni di Chiara pubblicate.
+
+## 5. Enigmi (le otto punte)
+Ogni punta è legata a una Beatitudine e si legge con il «gioco dei pentimenti». Innesco: il cartiglio dell'angelo nella *Natività*.
+1. Firma *f. MichelAn* nella *Decollazione* (La Valletta) → disegno di un pozzo con grata (Beatitudine dei perseguitati).
+2. Graffito nella Guva («Beati qui lugent»).
+3. *Seppellimento di Santa Lucia* (Siracusa), letto con luce radente → apertura a forma di orecchio.
+4. Orecchio di Dionisio («Lazare, veni foras»).
+5. *Resurrezione di Lazzaro* (Messina) → Beatitudine dei misericordiosi.
+6. *Sette opere di Misericordia* (Pio Monte, Napoli): i sette gesti = le sette punte.
+7. *Martirio di Sant'Orsola* (Gallerie d'Italia, via Toledo).
+8. Vuota: Porto Ercole, «dove lui smise di fuggire» (dalla lettera di Arturo).
+
+## 6. Dettagli fissati nei capitoli scritti
+- Il ritorno della tela: nessuna effrazione, allarme non scattato, telecamera all'angolo guasta da settembre; chi l'ha portata aveva una chiave.
+- La copia ad alta definizione è stata staccata e appoggiata nel vestibolo con la faccia al muro e due spessori di gommapiuma: chi l'ha fatto conosce il mestiere.
+- Foto della scena del 1969: macchie descritte come "cera" nel verbale, mai analizzate; Giulio capisce che sono gocce di un liquido (sangue) cadute da qualcuno in movimento verso la porta. Lanza non commenta.
+- Il Comando TPC è nato il 3 maggio 1969 ("il peccato originale" del Comando).
+- Le leggende sulla tela (stalla, topi e maiali, collezionista svizzero, tappeto di un boss) e i collaboratori di giustizia con versioni incompatibili.
+
+## 7. Cronologia
+- 1606 fuga di Caravaggio da Roma · 1607 Malta · luglio 1608 cavaliere, *Decollazione* · agosto–ottobre 1608 Guva, evasione con il documento · 1° dicembre 1608 espulsione · 1608–1609 Sicilia (*Natività* datata 1609) · ottobre 1609 Cerriglio · 18 luglio 1610 morte a Porto Ercole.
+- 1968 Arturo giura come Custode · 3 maggio 1969 nasce il Comando TPC · settembre 1969 sopralluogo · 17–18 ottobre 1969 furto · 1974 Arturo a Malta (foto con Ġużeppi; sigla "A.M. 1974") · 1980 nasce Giulio · 1992 separazione, Elena e Giulio a Roma · 1993 Arturo in Lunigiana · autunno 2010 Arturo a Palermo · marzo 2011 morte e funerale.
+- Presente: 21 dic Roma–Palermo · 22 Malta · 23 Siracusa, Messina, Napoli · 24 Porto Ercole, Roma, Messa · 25 Roma. Epilogo: primavera, Palermo.
+
+## 8. Luoghi
+Roma (Santa Maria della Pace, Istituto Centrale per il Restauro, Aventino, Verano, Monteverde, Archivio Apostolico, Vaticano, cupola e ballatoio di San Pietro); Palermo (Punta Raisi, via dell'Immacolatella e Oratorio di San Lorenzo con gli stucchi del Serpotta, caserma, laboratorio, Kalsa, via Notarbartolo, Mondello); Pozzallo; Malta (La Valletta, Concattedrale, Biblioteca Nazionale, Sliema, Grand Harbour, Birgu, Forte Sant'Angelo e Guva, Mdina); Siracusa (Ortigia, Orecchio di Dionisio); Messina; Napoli (Cerriglio, Pio Monte, Gallerie d'Italia, via Toledo, Quartieri Spagnoli); Porto Ercole (Sant'Erasmo, Rocca, spiaggia). Verificare le collocazioni attuali delle opere durante la scrittura.
+
+## 9. Stile
+Presente (storia principale) / passato remoto (prologo). Terza persona, focalizzazione variabile: Giulio prevalente; Albani, Lanza, Sofia, Sacrestano solo nei capitoli previsti. Niente interludi storici. Caporali («È lei» disse.). Dialoghi 35–40%. Lessico concreto, niente calchi dall'inglese, niente aggettivi enfatici. Spiegazioni al massimo un paragrafo, in azione. Ogni capitolo chiude con un gancio. Word: A4, Garamond 12, interlinea 1,5, giustificato, rientro prima riga, Titolo 1, ogni capitolo su pagina nuova, numeri di pagina in basso.
+
+## 10. Fili narrativi
+**Aperti (con punto di chiusura):** perché Arturo era lì nel 1969 (cap. 52) · chi diede la chiave al ladro del 1969 (capp. 52/57) · le macchie di sangue del 1969 (cap. 52/57) · il padre di Albani e la cicatrice (cap. 57) · Giulio manovrato da Albani (cap. 34) · Lanza traditore (cap. 50) · il «gioco dei pentimenti» (cap. 8) · il viaggio di Arturo nel 2010 (capp. 11, 49) · il contenuto del documento (cap. 69) · la terza strada (cap. 72) · le vertigini (cap. 66) · la mano ferita (cap. 70 ed epilogo) · il cronista che rimette il nome Moretti sui giornali (cap. 12 e seguenti).
+**Chiusi nel testo:** nessuno.

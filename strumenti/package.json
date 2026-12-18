@@ -1,0 +1,6 @@
+{
+  "name": "ottava-punta-strumenti",
+  "private": true,
+  "description": "Script per generare Manoscritto e Bozza in formato Word",
+  "dependencies": { "docx": "^9.0.0" }
+}
