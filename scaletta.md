@@ -58,7 +58,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **24. La sala di lettura** · Giulio · [NUOVO] · [SCRITTO] — Con Sofia studia gli atti del processo dell'Ordine contro Caravaggio (1608): l'evasione, l'espulsione, un oggetto "sottratto" mai nominato. Cambiamento: Caravaggio non è fuggito per una rissa. Gancio: un usciere li riconosce e prende il telefono.
 
-**25. Concattedrale, notte** · Giulio — Infrarossi: sotto la firma il pozzo con la grata. Gancio: passi sulle lapidi.
+**25. Concattedrale, notte** · Giulio · [SCRITTO] — Infrarossi: sotto la firma il pozzo con la grata. Gancio: passi sulle lapidi.
 
 **26. Concattedrale** · Giulio — Lotta con il Sacrestano; la mano destra ferita. Gancio: «Ci firma anche lui, adesso.»
 
