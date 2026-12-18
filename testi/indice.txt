@@ -22,3 +22,4 @@ Capitolo 20||20_cap20.txt
 Capitolo 21||21_cap21.txt
 Capitolo 22||22_cap22.txt
 Capitolo 23||23_cap23.txt
+Capitolo 24||24_cap24.txt
