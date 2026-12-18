@@ -70,7 +70,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **30. La Guva** · Giulio · [SCRITTO] — Risalita, colluttazione, il tesserino di Vatican Media. Gancio: «24 dicembre».
 
-**31. Birgu** · Giulio · [NUOVO] — Inseguimento della polizia maltese tra i vicoli delle Tre Città; si salvano con un'astuzia di Sofia e una barca. Cambiamento: sono ricercati anche a Malta, senza più rifugi. Gancio: Sofia: «C'è un solo posto dove nessuno ci cercherà. Mdina.»
+**31. Birgu** · Giulio · [NUOVO] · [SCRITTO] — Inseguimento della polizia maltese tra i vicoli delle Tre Città; si salvano con un'astuzia di Sofia e una barca. Cambiamento: sono ricercati anche a Malta, senza più rifugi. Gancio: Sofia: «C'è un solo posto dove nessuno ci cercherà. Mdina.»
 
 **32. Roma** · Albani — Si adatta al tesserino perso. Gancio: «Allora sarà Lanza a portarmeli.»
 
