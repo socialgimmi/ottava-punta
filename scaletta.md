@@ -52,7 +52,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **21. Roma** · Albani · [SCRITTO] — Telefonata con Lanza; frammento dello scandalo. Gancio: «A Mdina c'è ancora un vecchio che sa troppo.»
 
-**22. Biblioteca Nazionale** · Sofia — Inventario del 1608: *testimonium Salomes obstetricis* mancante; lo tace. Gancio: sigla *A.M. 1974*.
+**22. Biblioteca Nazionale** · Sofia · [SCRITTO] — Inventario del 1608: *testimonium Salomes obstetricis* mancante; lo tace. Gancio: sigla *A.M. 1974*.
 
 **23. Sliema, la casa di Sofia** · Giulio · [NUOVO] — Si nascondono di giorno nell'appartamento di Sofia: libri, nessuna foto di famiglia recente, segni dei Custodi. Primo momento intimo; Giulio intravede chi è lei. Cambiamento: la diffidenza si incrina. Gancio: Giulio trova tra le carte di Sofia una fotocopia della foto segnaletica di Arturo: lei sapeva tutto di lui prima di incontrarlo.
 
