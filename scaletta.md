@@ -74,7 +74,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **32. Roma** · Albani · [SCRITTO] — Si adatta al tesserino perso. Gancio: «Allora sarà Lanza a portarmeli.»
 
-**33. Mdina** · Giulio — Ġużeppi, il registro dei Custodi. Gancio: la firma di Arturo, 1968.
+**33. Mdina** · Giulio · [SCRITTO] — Ġużeppi, il registro dei Custodi. Gancio: la firma di Arturo, 1968.
 
 **34. Mdina — PUNTO CENTRALE** · Giulio — «Noi non l'abbiamo riportata, quella tela.» Giulio capisce di lavorare per Albani; il bersaglio è San Pietro a Natale. Gancio: «Allora sono io che gli sto aprendo la strada.»
 
