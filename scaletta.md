@@ -88,7 +88,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **38. Siracusa, Santa Lucia** · Giulio · [SCRITTO] — Luce radente. Gancio: Lanza in Piazza Duomo.
 
-**39. Piazza Duomo** · Giulio — Falsa alleanza. Gancio: «Da adesso, niente segreti tra noi.»
+**39. Piazza Duomo** · Giulio · [SCRITTO] — Falsa alleanza. Gancio: «Da adesso, niente segreti tra noi.»
 
 **40. Roma, Verano** · Albani — Gancio: «Domani a quest'ora il mondo intero starà guardando.»
 
