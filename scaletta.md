@@ -32,7 +32,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **12. Oratorio, scena del crimine** · Lanza · [SCRITTO] — Investigatore turbato; impronte di Giulio; caccia all'uomo; il nome Moretti sui siti di notizie (il cronista). Dettaglio: il rosario con la croce ottagona. Gancio: sorveglia porti e aeroporti «tutti tranne quelli piccoli, per ora».
 
-**13. Mondello, casa sicura** · Giulio — Scontro con Sofia, mezza verità. Gancio: «Suo padre non ha rubato quel quadro. Ma non le dirò cosa ha fatto finché non mi dimostrerà che sa leggerlo.»
+**13. Mondello, casa sicura** · Giulio · [SCRITTO] — Scontro con Sofia, mezza verità. Gancio: «Suo padre non ha rubato quel quadro. Ma non le dirò cosa ha fatto finché non mi dimostrerà che sa leggerlo.»
 
 **14. Mondello, notte** · Giulio — Primo enigma: sotto il cartiglio dell'angelo una scritta diversa che rimanda all'unica firma di Caravaggio. Gancio: «Malta. La prima punta è Malta.»
 
