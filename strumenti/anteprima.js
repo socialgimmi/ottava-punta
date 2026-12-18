@@ -19,6 +19,7 @@ const dati = { manoscritto, bozza, paroleM: parole(manoscritto), paroleB: parole
 const html = `<!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Il segreto dell'ottava punta</title>
+<meta name="claude:search" content="Pagina di lettura di un romanzo thriller in lavorazione, impaginato come un manoscritto Word in A4 con Garamond, interlinea 1,5 e numeri di pagina. Due schede: il manoscritto con i capitoli approvati e la bozza del capitolo da approvare. Si sfoglia pagina per pagina, come un libro.">
 <style>
 @font-face{font-family:"EBG";font-style:normal;font-weight:400 800;src:url(data:font/woff2;base64,${font('latin-normal-400.woff2')}) format("woff2")}
 @font-face{font-family:"EBG";font-style:italic;font-weight:400;src:url(data:font/woff2;base64,${font('latin-italic-400.woff2')}) format("woff2")}
