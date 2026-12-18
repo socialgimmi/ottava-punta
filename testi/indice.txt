@@ -50,3 +50,4 @@ Capitolo 48||48_cap48.txt
 Capitolo 49||49_cap49.txt
 Capitolo 50||50_cap50.txt
 Capitolo 51||51_cap51.txt
+Capitolo 52||52_cap52.txt
