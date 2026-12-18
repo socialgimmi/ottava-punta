@@ -38,7 +38,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **15. Roma** · Albani · [SCRITTO] — Saputo di Sofia, sorride. Gancio: «Lasciateli andare. Ci porteranno loro dove nessuno di noi sa arrivare.»
 
-**16. Una cabina telefonica sulla statale** · Giulio · [NUOVO] — Giulio chiama Chiara da un telefono pubblico. I carabinieri l'hanno già interrogata; lei ammette di aver mandato tutte le immagini a Lanza "come richiesto". Giulio liquida il dubbio (Lanza è il responsabile delle indagini). Cambiamento: un sospetto seminato e ignorato. Gancio: Chiara: «Giulio, mi hanno chiesto anche di tua madre.»
+**16. Una cabina telefonica sulla statale** · Giulio · [NUOVO] · [SCRITTO] — Giulio chiama Chiara da un telefono pubblico. I carabinieri l'hanno già interrogata; lei ammette di aver mandato tutte le immagini a Lanza "come richiesto". Giulio liquida il dubbio (Lanza è il responsabile delle indagini). Cambiamento: un sospetto seminato e ignorato. Gancio: Chiara: «Giulio, mi hanno chiesto anche di tua madre.»
 
 **17. Pozzallo, alba del 22** · Giulio — Posto di blocco, peschereccio dei Custodi, pattuglia. Gancio: si stacca dal molo mentre i lampeggianti illuminano la banchina.
 
