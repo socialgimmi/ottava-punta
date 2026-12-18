@@ -78,7 +78,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **34. Mdina — PUNTO CENTRALE** · Giulio · [SCRITTO] — «Noi non l'abbiamo riportata, quella tela.» Giulio capisce di lavorare per Albani; il bersaglio è San Pietro a Natale. Gancio: «Allora sono io che gli sto aprendo la strada.»
 
-**35. Mdina, notte** · Sofia — Il nonno le affida la chiave delle Beatitudini. Gancio: fari nella città silenziosa.
+**35. Mdina, notte** · Sofia · [SCRITTO] — Il nonno le affida la chiave delle Beatitudini. Gancio: fari nella città silenziosa.
 
 **36. I bastioni** · Giulio — Muore Ġużeppi; arriva Lanza in ritardo. Gancio: «Siracusa. La terza punta è Siracusa.»
 
