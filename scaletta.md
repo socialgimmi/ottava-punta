@@ -80,7 +80,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **35. Mdina, notte** · Sofia · [SCRITTO] — Il nonno le affida la chiave delle Beatitudini. Gancio: fari nella città silenziosa.
 
-**36. I bastioni** · Giulio — Muore Ġużeppi; arriva Lanza in ritardo. Gancio: «Siracusa. La terza punta è Siracusa.»
+**36. I bastioni** · Giulio · [SCRITTO] — Muore Ġużeppi; arriva Lanza in ritardo. Gancio: «Siracusa. La terza punta è Siracusa.»
 
 ## ATTO II-b – 23 dicembre – alba del 24 (capp. 37–55)
 

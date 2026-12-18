@@ -34,3 +34,4 @@ Capitolo 32||32_cap32.txt
 Capitolo 33||33_cap33.txt
 Capitolo 34||34_cap34.txt
 Capitolo 35||35_cap35.txt
+Capitolo 36||36_cap36.txt
