@@ -86,7 +86,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **37. Canale di Sicilia** · Giulio · [SCRITTO] — Gancio: «So cos'è il documento. L'ho sempre saputo.»
 
-**38. Siracusa, Santa Lucia** · Giulio — Luce radente. Gancio: Lanza in Piazza Duomo.
+**38. Siracusa, Santa Lucia** · Giulio · [SCRITTO] — Luce radente. Gancio: Lanza in Piazza Duomo.
 
 **39. Piazza Duomo** · Giulio — Falsa alleanza. Gancio: «Da adesso, niente segreti tra noi.»
 
