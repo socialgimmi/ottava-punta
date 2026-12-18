@@ -1,5 +1,5 @@
 # BIBBIA DEL LIBRO – *Il segreto dell'ottava punta*
-*Aggiornata a: Fase 4 in corso — approvati Prologo e Capitoli 1–5. Prossimo: Capitolo 6.*
+*Aggiornata a: Fase 4 in corso — approvati Prologo e Capitoli 1–5. Capitolo 6 scritto, in attesa di approvazione.*
 
 ## 1. Premessa e tema
 Thriller nello stile di Dan Brown, in italiano, **circa 130.000 parole** (72 capitoli + prologo + epilogo, media circa 1.750 parole). La *Natività con i santi Lorenzo e Francesco* di Caravaggio, rubata a Palermo nel 1969, ricompare intatta nel suo oratorio con un biglietto del defunto Arturo Moretti nel telaio. Sotto la pittura c'è una croce ottagona nascosta: sette punte segnano le tappe dell'ultima fuga di Caravaggio, l'ottava è vuota e indica dove il pittore nascose la testimonianza della levatrice Salomè, sottratta all'Ordine nel 1608. Il restauratore Giulio Moretti deve trovarla prima che i Vigilanti di Albani la rivelino al mondo con un attentato durante la Messa della notte di Natale a San Pietro.
@@ -87,6 +87,11 @@ Ogni punta è legata a una Beatitudine e si legge con il «gioco dei pentimenti�
 - La tela è nel laboratorio regionale di restauro (piano terra di un ex convento, a pochi isolati dalla cattedrale). Tecnica del laboratorio senza nome (capelli fermati con una matita); il collega esperto del software è in ferie fino all'Epifania, perciò Chiara ricompone le immagini da Roma in videochiamata.
 - Riflettografia IR: oltre 300 riquadri. Caravaggio non disegnava (solo incisioni col manico del pennello, visibili in luce radente). Pentimento sull'ala destra dell'angelo (prima più aperta): Giulio sente riaffiorare per un attimo il «gioco» (non lo ricorda ancora: cap. 8).
 - Sotto la pittura: linee a carbone tracciate col righello che passano per punti precisi della composizione (mano della Madonna, cartiglio dell'angelo, saio di san Francesco). Al centro, dal punto in cui il Bambino tocca la paglia, una croce a otto punte (croce ottagona). Il quadro è una mappa.
+- **Cap. 6:** sera del 21, laboratorio vuoto dalle 19:30; un piantone alla porta. Lanza: «Se le viene in mente qualcosa, chiami me. A qualsiasi ora.» A Giulio è stata prenotata una stanza in un albergo vicino (il carabiniere autista sa quale); Giulio non ci è ancora andato.
+- Giulio ricalca la croce su acetato (ricalca sempre a mano: «la mano vede cose che l'occhio salta»). Sulla punta di sette bracci c'è un **cerchietto** a carbone grande come una lenticchia; l'ottava punta è nuda. Le sette punte segnate cadono su: bordo del cartiglio dell'angelo, dita di san Lorenzo, piede nudo di san Francesco, occhio del bue, ginocchio della Madonna, spalla dell'uomo seduto in primo piano, fascio di paglia accanto al Bambino. L'ottava punta verso l'**angolo in alto a destra**, dipinto solo di nero. Distanze centro–cerchietti quasi uguali (compasso). Nessun segno in superficie, nemmeno in luce radente. Giulio prova iniziali, rosa dei venti, misure: nessun significato.
+- La fascia di rinforzo sul margine sinistro è tagliata con le **forbici zigzag** in uso nei laboratori negli anni Settanta (indizio: Arturo).
+- Giulio non mangia dalla mattina. Sveglio dalle 5 circa.
+- Alle 20:50 Chiara chiama: dal server dell'Istituto (lei è amministratrice) qualcuno ha scaricato con l'utenza creata per il Comando **tutti i 314 riquadri grezzi** dalla cartella di lavoro non condivisa, dalle 19:52 alle 19:56, da una **connessione mobile a Roma** (non rete del Comando né dello Stato). Il brigadiere di turno al Comando non sa nulla. Chiara ha bloccato l'utenza, cambiato le password e portato a casa una copia su **disco esterno** (sul tavolo della cucina accanto ai quaderni del figlio). Giulio pensa a Lanza e scaccia il pensiero.
 - **Seme:** Lanza chiede a Chiara di caricare *tutte* le immagini sul server del Comando, con credenziali sue («catena di custodia»): prepara capp. 6 e 16. Durante la scoperta Lanza telefona nel corridoio; rientra in silenzio quando appare la croce.
 
 ## 7. Cronologia
@@ -102,5 +107,5 @@ Presente (storia principale) / passato remoto (prologo). Terza persona, focalizz
 
 ## 10. Fili narrativi
 **Aperti (con punto di chiusura):** perché Arturo era lì nel 1969 (cap. 52) · chi diede la chiave al ladro del 1969 (capp. 52/57) · le macchie di sangue del 1969 (cap. 52/57) · il padre di Albani e la cicatrice (cap. 57) · Giulio manovrato da Albani (cap. 34) · Lanza traditore (cap. 50) · il «gioco dei pentimenti» (cap. 8) · il viaggio di Arturo nel 2010 (capp. 11, 49) · il contenuto del documento (cap. 69) · la terza strada (cap. 72) · le vertigini (cap. 66) · la mano ferita (cap. 70 ed epilogo) · il cronista che rimette il nome Moretti sui giornali (cap. 12 e seguenti).
-**Aperti dal cap. 5:** le linee della mappa e i punti che toccano (cap. 6) · le immagini consegnate a Lanza (capp. 6, 16).
+**Aperti dal cap. 5–6:** le sette punte segnate e l'ottava vuota (significato: cap. 14 e seguenti) · chi ha scaricato i riquadri grezzi da Roma (Albani via Lanza; capp. 16, 34, 50) · il disco esterno di Chiara con la copia di tutti i file (utile in Atto III).
 **Chiusi nel testo:** nessuno.
