@@ -20,7 +20,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **6. Il laboratorio, di notte** · Giulio · [NUOVO] · [SCRITTO] — Giulio resta solo con la tela; studia le sette punte segnate e l'ottava vuota; nessun significato evidente. Chiara lo chiama: qualcuno ha scaricato da remoto i file della riflettografia con credenziali del Comando. Cambiamento: Giulio capisce che non è l'unico a leggere la mappa. Gancio: Chiara: «Chi altro sta guardando il tuo quadro, Giulio?»
 
-**7. Palermo** · Sacrestano · [IN BOZZA] — Osserva il laboratorio, segue Saverio sconvolto. Gancio: Saverio lascia un messaggio a Giulio: «Io l'ho visto, chi l'ha portata.»
+**7. Palermo** · Sacrestano · [SCRITTO] — Osserva il laboratorio, segue Saverio sconvolto. Gancio: Saverio lascia un messaggio a Giulio: «Io l'ho visto, chi l'ha portata.»
 
 **8. Palermo, albergo, notte** · Giulio — Respiro; riaffiora il ricordo del «gioco dei pentimenti» (il padre, la lente, «cerca dove il pittore ha cambiato idea»); ascolta il messaggio, appuntamento alle 23 all'oratorio. Gancio: esce da solo, senza avvertire Lanza.
 

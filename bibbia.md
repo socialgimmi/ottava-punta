@@ -1,5 +1,5 @@
 # BIBBIA DEL LIBRO – *Il segreto dell'ottava punta*
-*Aggiornata a: Fase 4 in corso — approvati Prologo e Capitoli 1–6. Capitolo 7 scritto, in attesa di approvazione.*
+*Aggiornata a: Fase 4 in corso — approvati Prologo e Capitoli 1–7. Prossimo: Capitolo 8.*
 
 ## 1. Premessa e tema
 Thriller nello stile di Dan Brown, in italiano, **circa 130.000 parole** (72 capitoli + prologo + epilogo, media circa 1.750 parole). La *Natività con i santi Lorenzo e Francesco* di Caravaggio, rubata a Palermo nel 1969, ricompare intatta nel suo oratorio con un biglietto del defunto Arturo Moretti nel telaio. Sotto la pittura c'è una croce ottagona nascosta: sette punte segnano le tappe dell'ultima fuga di Caravaggio, l'ottava è vuota e indica dove il pittore nascose la testimonianza della levatrice Salomè, sottratta all'Ordine nel 1608. Il restauratore Giulio Moretti deve trovarla prima che i Vigilanti di Albani la rivelino al mondo con un attentato durante la Messa della notte di Natale a San Pietro.

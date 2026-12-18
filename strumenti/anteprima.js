@@ -11,7 +11,7 @@ const leggi = (titolo, sotto, file) => ({ titolo, sotto: sotto || '', testo: fs.
 const manoscritto = fs.readFileSync(path.join(root, 'testi', 'indice.txt'), 'utf8').trim().split('\n').filter(Boolean)
   .map(r => { const [t, s, f] = r.split('|'); return leggi(t, s, path.join(root, 'testi', f)); });
 const bozzaFile = path.join(root, 'lavoro', 'bozza.json');
-const bozza = fs.existsSync(bozzaFile) ? JSON.parse(fs.readFileSync(bozzaFile, 'utf8')).map(b => leggi(b.titolo, b.sotto, path.join(root, b.file))) : [];
+const bozza = fs.existsSync(bozzaFile) ? JSON.parse(fs.readFileSync(bozzaFile, 'utf8')).filter(b => fs.existsSync(path.join(root, b.file))).map(b => leggi(b.titolo, b.sotto, path.join(root, b.file))) : [];
 const parole = arr => arr.reduce((n, c) => n + c.testo.split(/\s+/).filter(w => w !== '*').length, 0);
 const dati = { manoscritto, bozza, paroleM: parole(manoscritto), paroleB: parole(bozza),
   aggiornato: new Date().toLocaleString('it-IT', { timeZone: 'Europe/Rome', dateStyle: 'long', timeStyle: 'short' }) };
