@@ -46,7 +46,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 ## ATTO II-a – Malta, 22 dicembre (capp. 19–36)
 
-**19. La Valletta, alba** · Giulio — Gancio: il mandato d'arresto europeo in TV.
+**19. La Valletta, alba** · Giulio · [SCRITTO] — Gancio: il mandato d'arresto europeo in TV.
 
 **20. Concattedrale, oratorio** · Giulio — La *Decollazione*, la firma nel sangue; serve una camera a infrarossi. Gancio: «Mi serve stanotte.»
 
