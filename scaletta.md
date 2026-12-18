@@ -68,7 +68,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **29. Forte Sant'Angelo, la Guva** · Giulio · [SCRITTO] — Vertigini; graffito «Beati qui lugent». Gancio: la corda sparisce.
 
-**30. La Guva** · Giulio — Risalita, colluttazione, il tesserino di Vatican Media. Gancio: «24 dicembre».
+**30. La Guva** · Giulio · [SCRITTO] — Risalita, colluttazione, il tesserino di Vatican Media. Gancio: «24 dicembre».
 
 **31. Birgu** · Giulio · [NUOVO] — Inseguimento della polizia maltese tra i vicoli delle Tre Città; si salvano con un'astuzia di Sofia e una barca. Cambiamento: sono ricercati anche a Malta, senza più rifugi. Gancio: Sofia: «C'è un solo posto dove nessuno ci cercherà. Mdina.»
 

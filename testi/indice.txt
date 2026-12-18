@@ -28,3 +28,4 @@ Capitolo 26||26_cap26.txt
 Capitolo 27||27_cap27.txt
 Capitolo 28||28_cap28.txt
 Capitolo 29||29_cap29.txt
+Capitolo 30||30_cap30.txt
