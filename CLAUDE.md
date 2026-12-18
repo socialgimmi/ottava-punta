@@ -32,6 +32,7 @@ Leggilo sempre per intero all'inizio di ogni sessione, poi leggi `bibbia.md` e `
 - Dopo ogni capitolo approvato aggiorna `bibbia.md` (nuovi dettagli, fili aperti/chiusi) e la sezione STATO DEL LAVORO qui sopra.
 - **Sessioni nel browser (Claude Code nel cloud):** al termine di ogni consegna fai commit e push, così l'autore può scaricare i .docx da GitHub. Ricorda all'autore di unire (merge) il ramo quando un gruppo di capitoli è approvato, oppure di avviare la sessione successiva partendo dall'ultimo ramo.
 - Conta le parole con `wc -w lavoro/capNN.txt`.
+- **Anteprima a lato (richiesta dell'autore):** dopo ogni aggiornamento del Manoscritto esegui anche `node anteprima.js` e invia all'autore `Il segreto dell'ottava punta - Manoscritto (anteprima).html` con SendUserFile (display: render), così può seguire il libro confermato in un pannello laterale. A inizio sessione invialo subito.
 
 ---
 
