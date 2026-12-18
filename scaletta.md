@@ -22,7 +22,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **7. Palermo** · Sacrestano · [SCRITTO] — Osserva il laboratorio, segue Saverio sconvolto. Gancio: Saverio lascia un messaggio a Giulio: «Io l'ho visto, chi l'ha portata.»
 
-**8. Palermo, albergo, notte** · Giulio — Respiro; riaffiora il ricordo del «gioco dei pentimenti» (il padre, la lente, «cerca dove il pittore ha cambiato idea»); ascolta il messaggio, appuntamento alle 23 all'oratorio. Gancio: esce da solo, senza avvertire Lanza.
+**8. Palermo, albergo, notte** · Giulio · [IN BOZZA] — Respiro; riaffiora il ricordo del «gioco dei pentimenti» (il padre, la lente, «cerca dove il pittore ha cambiato idea»); ascolta il messaggio, appuntamento alle 23 all'oratorio. Gancio: esce da solo, senza avvertire Lanza.
 
 **9. Oratorio, ore 23** · Giulio — Saverio morto ai piedi dell'altare con una croce ottagona incisa sulla mano; Giulio lo tocca; sirene; Sofia esce dal buio. Gancio: «Se resta qui, domattina l'assassino è lei. Come suo padre.»
 
