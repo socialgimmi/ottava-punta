@@ -108,7 +108,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **48. Pio Monte della Misericordia** · Giulio · [SCRITTO] — Settimo enigma → Sant'Orsola. Gancio: nel cortile c'è sua madre.
 
-**49. Napoli** · Giulio — Elena, la notte del 1969, la lettera mai aperta. Gancio: «Lanza era a Mdina prima di noi. Giulio, ascoltami.»
+**49. Napoli** · Giulio · [SCRITTO] — Elena, la notte del 1969, la lettera mai aperta. Gancio: «Lanza era a Mdina prima di noi. Giulio, ascoltami.»
 
 **50. Gallerie d'Italia, via Toledo** · Giulio — Ultimo indizio → Porto Ercole; Lanza getta la maschera; Sofia presa. Gancio: «Mi dispiace, Giulio. Davvero.»
 
