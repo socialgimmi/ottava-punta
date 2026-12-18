@@ -34,7 +34,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **13. Mondello, casa sicura** · Giulio · [SCRITTO] — Scontro con Sofia, mezza verità. Gancio: «Suo padre non ha rubato quel quadro. Ma non le dirò cosa ha fatto finché non mi dimostrerà che sa leggerlo.»
 
-**14. Mondello, notte** · Giulio — Primo enigma: sotto il cartiglio dell'angelo una scritta diversa che rimanda all'unica firma di Caravaggio. Gancio: «Malta. La prima punta è Malta.»
+**14. Mondello, notte** · Giulio · [SCRITTO] — Primo enigma: sotto il cartiglio dell'angelo una scritta diversa che rimanda all'unica firma di Caravaggio. Gancio: «Malta. La prima punta è Malta.»
 
 **15. Roma** · Albani — Saputo di Sofia, sorride. Gancio: «Lasciateli andare. Ci porteranno loro dove nessuno di noi sa arrivare.»
 
