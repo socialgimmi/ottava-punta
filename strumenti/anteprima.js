@@ -1,4 +1,4 @@
-// Genera "Il segreto dell'ottava punta - Lettura.html": il libro impaginato come un volume pronto per la stampa,
+// Genera "Il segreto dell'ottava punta - Lettura.html": il libro impaginato come i file Word (A4, Garamond 12, interlinea 1,5),
 // con due schede: il Manoscritto (solo le parti approvate, da testi/indice.txt) e la Bozza in lavorazione
 // (lavoro/bozza.json, scritto da bozza.js). Viene rigenerato in automatico da manoscritto.js e bozza.js.
 // Uso manuale (dalla cartella strumenti):  node anteprima.js
@@ -22,10 +22,12 @@ const html = `<!DOCTYPE html>
 <style>
 @font-face{font-family:"EBG";font-style:normal;font-weight:400 800;src:url(data:font/woff2;base64,${font('latin-normal-400.woff2')}) format("woff2")}
 @font-face{font-family:"EBG";font-style:italic;font-weight:400;src:url(data:font/woff2;base64,${font('latin-italic-400.woff2')}) format("woff2")}
-:root{--pw:567px;--ph:794px}
+:root{--pw:794px;--ph:1123px;--m:94.5px}
+/* Stessa impaginazione dei file Word: A4, margini 2,5 cm, Garamond 12, interlinea 1,5, giustificato,
+   rientro di prima riga 0,75 cm, titoli di capitolo centrati in grassetto, numero di pagina in basso al centro */
 *{box-sizing:border-box}
-html,body{margin:0;background:#e9e6df;color:#1c1b19}
-body{font-family:"EBG",Garamond,"Times New Roman",serif}
+html,body{margin:0;background:#e6e6e6;color:#000}
+body{font-family:Garamond,"EBG","Times New Roman",serif}
 nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:10px 14px;background:#2b2925;color:#eee;font-family:system-ui,sans-serif;font-size:14px}
 nav button{font:inherit;border:0;border-radius:6px;padding:7px 14px;background:transparent;color:#cfcac0;cursor:pointer}
 nav button.on{background:#f3efe6;color:#1c1b19;font-weight:600}
@@ -33,36 +35,27 @@ nav .badge{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:10
 nav .info{margin-left:auto;color:#a9a397;font-size:12.5px}
 .vista{display:none;padding:28px 0 60px}
 .vista.on{display:block}
-.vuota{max-width:420px;margin:80px auto;text-align:center;font-style:italic;font-size:20px;color:#6b665d}
-.libro{display:flex;flex-direction:column;align-items:center;gap:26px}
-.pagina{position:relative;width:var(--pw);height:var(--ph);background:#fffdf8;box-shadow:0 1px 3px rgba(0,0,0,.12),0 8px 24px rgba(0,0,0,.08);overflow:hidden}
-.bozza .pagina::after{content:"BOZZA";position:absolute;top:22px;right:-34px;transform:rotate(45deg);background:#b4542f;color:#fff;font:600 10px/1 system-ui,sans-serif;letter-spacing:2px;padding:5px 40px}
-.testata{position:absolute;top:40px;left:68px;right:68px;text-align:center;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#7a746a}
-.numero{position:absolute;bottom:38px;left:0;right:0;text-align:center;font-size:12px;color:#4a463f}
-.corpo{position:absolute;top:76px;bottom:74px;left:68px;right:68px;font-size:15.4px;line-height:1.47;hyphens:auto;-webkit-hyphens:auto;text-rendering:optimizeLegibility;font-kerning:normal}
-.pari .corpo{left:62px;right:74px}.dispari .corpo{left:74px;right:62px}
-.corpo p{margin:0;text-align:justify;text-indent:1.4em;orphans:1;widows:1}
-.corpo p.primo,.corpo p.cont,.corpo p.dopo-stacco{text-indent:0}
+.vuota{max-width:420px;margin:80px auto;text-align:center;font-style:italic;font-size:20px;color:#555}
+.libro{display:flex;flex-direction:column;align-items:center;gap:22px}
+.pagina{position:relative;width:var(--pw);height:var(--ph);background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.18);overflow:hidden}
+.numero{position:absolute;bottom:47px;left:var(--m);right:var(--m);text-align:center;font-size:14.67px;line-height:1.15}
+.corpo{position:absolute;top:var(--m);bottom:var(--m);left:var(--m);right:var(--m);font-size:16px;line-height:1.44;font-kerning:normal}
+.corpo p{margin:0;text-align:justify;text-indent:28.35px}
+.corpo p.cont{text-indent:0}
 .corpo p.spezzato{text-align-last:justify}
-.corpo p.stacco{text-align:center;text-indent:0;margin:.75em 0;letter-spacing:.6em;color:#57524a}
-.capolettera{float:left;font-size:2.95em;line-height:.86;padding:.04em .08em 0 0;font-weight:500}
-.corpo p.primo + p{clear:left}
-.maiuscoletto{font-variant:small-caps;letter-spacing:.04em}
-.apertura{height:205px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding-bottom:34px}
-.apertura .etichetta{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:#7a746a;margin-bottom:10px}
-.apertura .titolo{font-size:46px;line-height:1;font-weight:500}
-.apertura .sotto{margin-top:14px;font-style:italic;font-size:15.5px;color:#4a463f;max-width:340px}
-.apertura .fregio{margin-top:16px;width:46px;height:1px;background:#a49d90}
-.frontespizio{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 60px}
-.frontespizio h1{font-weight:500;font-size:38px;line-height:1.15;margin:0 0 22px}
-.frontespizio .romanzo{font-style:italic;font-size:17px;color:#4a463f}
-.frontespizio .fregio{margin:26px auto;width:60px;height:1px;background:#a49d90}
+.corpo p.stacco{text-align:center;text-indent:0;margin:16px 0}
+.apertura{text-align:center}
+.apertura .titolo{margin:0 0 16px;font-size:24px;font-weight:bold;line-height:1.44}
+.apertura .sotto{margin:0 0 32px;font-style:italic;font-size:16px;line-height:1.44}
+.frontespizio{text-align:center}
+.frontespizio h1{margin:320px 0 16px;font-size:34.67px;font-weight:bold;line-height:1.2}
+.frontespizio .romanzo{font-style:italic;font-size:18.67px;line-height:1.2}
 @media print{
-  @page{size:150mm 210mm;margin:0}
+  @page{size:A4;margin:0}
   html,body{background:#fff}
-  nav,.vista:not(.on),.bozza .pagina::after{display:none!important}
+  nav,.vista:not(.on){display:none!important}
   .vista{padding:0}.libro{gap:0;display:block;zoom:1!important}
-  .pagina{box-shadow:none;width:150mm;height:210mm;page-break-after:always;break-after:page}
+  .pagina{box-shadow:none;width:210mm;height:297mm;page-break-after:always;break-after:page}
 }
 </style></head><body>
 <nav>
@@ -76,8 +69,6 @@ nav .info{margin-left:auto;color:#a9a397;font-size:12.5px}
 <script>
 const D = JSON.parse(document.getElementById('dati').textContent);
 const TITOLO = "Il segreto dell'ottava punta";
-const NUMERI = ['','Uno','Due','Tre','Quattro','Cinque','Sei','Sette','Otto','Nove','Dieci','Undici','Dodici','Tredici','Quattordici','Quindici','Sedici','Diciassette','Diciotto','Diciannove','Venti'];
-function nomeCapitolo(t){ const m = t.match(/^Capitolo\\s+(\\d+)$/i); return m ? {etichetta:'Capitolo', titolo: m[1]} : {etichetta:'', titolo:t}; }
 
 // Un paragrafo diventa una lista di parole, ognuna con il suo stato corsivo.
 function parole(p){
@@ -91,7 +82,7 @@ function parole(p){
   });
   return out;
 }
-function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/'/g,'\u2019'); }
+function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
 const html1 = pz => pz.map(x => x.c ? '<em>'+esc(x.t)+'</em>' : esc(x.t)).join('');
 function riempi(el, toks, apertura){
   let h = '', i = 0;
@@ -112,7 +103,6 @@ function impagina(contenitore, capitoli, conFrontespizio){
     n++;
     const pg = document.createElement('div');
     pg.className = 'pagina ' + (n % 2 ? 'dispari' : 'pari');
-    if (!senzaTestata) { const t = document.createElement('div'); t.className = 'testata'; t.textContent = (n % 2 ? testata : TITOLO).replace(/'/g,'\u2019'); pg.appendChild(t); }
     const num = document.createElement('div'); num.className = 'numero'; num.textContent = n; pg.appendChild(num);
     corpo = document.createElement('div'); corpo.className = 'corpo'; pg.appendChild(corpo);
     contenitore.appendChild(pg);
@@ -120,25 +110,19 @@ function impagina(contenitore, capitoli, conFrontespizio){
   }
   const pieno = () => corpo.scrollHeight > corpo.clientHeight + 1;
   if (conFrontespizio) {
-    n++;
-    const pg = document.createElement('div'); pg.className = 'pagina dispari';
-    pg.innerHTML = '<div class="frontespizio"><h1>'+esc(TITOLO).replace(' dell','<br>dell')+'</h1><div class="fregio"></div><div class="romanzo">Romanzo</div></div>';
-    contenitore.appendChild(pg);
-    n++; const v = document.createElement('div'); v.className = 'pagina pari'; contenitore.appendChild(v);
+    nuovaPagina(true);
+    corpo.innerHTML = '<div class="frontespizio"><h1>'+esc(TITOLO)+'</h1><div class="romanzo">Romanzo</div></div>';
   }
   capitoli.forEach(cap => {
-    const nc = nomeCapitolo(cap.titolo);
-    testata = cap.titolo;
     nuovaPagina(true);
     const ap = document.createElement('div'); ap.className = 'apertura';
-    ap.innerHTML = (nc.etichetta ? '<div class="etichetta">'+nc.etichetta+'</div>' : '') +
-      '<div class="titolo">'+esc(nc.titolo)+'</div>' + (cap.sotto ? '<div class="sotto">'+esc(cap.sotto)+'</div>' : '') + '<div class="fregio"></div>';
+    ap.innerHTML = '<div class="titolo">'+esc(cap.titolo)+'</div>' + (cap.sotto ? '<div class="sotto">'+esc(cap.sotto)+'</div>' : '');
     corpo.appendChild(ap);
     let primo = true, dopoStacco = false;
     cap.testo.split(/\\n\\s*\\n/).forEach(par => {
       par = par.trim(); if (!par) return;
       if (par === '*') {
-        const s = document.createElement('p'); s.className = 'stacco'; s.textContent = '*  *  *';
+        const s = document.createElement('p'); s.className = 'stacco'; s.textContent = '*';
         corpo.appendChild(s);
         if (pieno() || corpo.children.length === 1) { s.remove(); }
         dopoStacco = true; return;
@@ -146,17 +130,17 @@ function impagina(contenitore, capitoli, conFrontespizio){
       let toks = parole(par), cont = false;
       while (toks.length) {
         const p = document.createElement('p');
-        if (cont) p.className = 'cont'; else if (primo) p.className = 'primo'; else if (dopoStacco) p.className = 'dopo-stacco';
+        if (cont) p.className = 'cont';
         corpo.appendChild(p);
-        riempi(p, toks, primo && !cont);
+        riempi(p, toks, false);
         if (!pieno()) break;
         // non entra tutto: cerca quante parole stanno in questa pagina
         let lo = 0, hi = toks.length - 1;
-        while (lo < hi) { const mid = Math.ceil((lo+hi)/2); riempi(p, toks.slice(0, mid), primo && !cont); if (pieno()) hi = mid - 1; else lo = mid; }
+        while (lo < hi) { const mid = Math.ceil((lo+hi)/2); riempi(p, toks.slice(0, mid), false); if (pieno()) hi = mid - 1; else lo = mid; }
         const vuota = corpo.children.length === 1;
         if (lo < 6 && !vuota) { p.remove(); } // evita righe isolate in fondo alla pagina
         else {
-          lo = Math.max(lo, 1); riempi(p, toks.slice(0, lo), primo && !cont);
+          lo = Math.max(lo, 1); riempi(p, toks.slice(0, lo), false);
           // giustifica l'ultima riga solo se è quasi piena (altrimenti le parole si allargano troppo)
           const m = document.createElement('span'); p.appendChild(m);
           const rm = m.getBoundingClientRect(), rp = p.getBoundingClientRect(); if (rm.left - rp.left > rp.width * 0.8) p.classList.add('spezzato');
@@ -172,7 +156,7 @@ function impagina(contenitore, capitoli, conFrontespizio){
 
 let pagine = {m:0, b:0};
 function scala(){
-  const z = Math.min(1, (window.innerWidth - 24) / 567);
+  const z = Math.min(1, (window.innerWidth - 24) / 794);
   document.querySelectorAll('.libro').forEach(l => l.style.zoom = z);
 }
 function mostra(v){
