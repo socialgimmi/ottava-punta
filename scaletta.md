@@ -60,7 +60,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **25. Concattedrale, notte** · Giulio · [SCRITTO] — Infrarossi: sotto la firma il pozzo con la grata. Gancio: passi sulle lapidi.
 
-**26. Concattedrale** · Giulio — Lotta con il Sacrestano; la mano destra ferita. Gancio: «Ci firma anche lui, adesso.»
+**26. Concattedrale** · Giulio · [SCRITTO] — Lotta con il Sacrestano; la mano destra ferita. Gancio: «Ci firma anche lui, adesso.»
 
 **27. Malta** · Lanza — Arriva, ispeziona; fotografa lo schermo della camera e lo invia. Gancio: la foto parte verso un numero senza nome.
 
