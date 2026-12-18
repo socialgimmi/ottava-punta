@@ -44,7 +44,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **18. Il Canale di Malta** · Giulio · [SCRITTO] — Traversata, la fuga di Caravaggio nel 1608 in senso inverso. Gancio: «Bentornata a casa, Sofia.»
 
-## ATTO II-a – Malta, 22 dicembre (capp. 19–36)
+## ATTO II-a – Malta, 22 dicembre – alba del 23 (capp. 19–36)
 
 **19. La Valletta, alba** · Giulio · [SCRITTO] — Gancio: il mandato d'arresto europeo in TV.
 
@@ -82,7 +82,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **36. I bastioni** · Giulio — Muore Ġużeppi; arriva Lanza in ritardo. Gancio: «Siracusa. La terza punta è Siracusa.»
 
-## ATTO II-b – 22–24 dicembre (capp. 37–55)
+## ATTO II-b – 23 dicembre – alba del 24 (capp. 37–55)
 
 **37. Canale di Sicilia** · Giulio — Gancio: «So cos'è il documento. L'ho sempre saputo.»
 
