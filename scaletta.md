@@ -104,7 +104,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **46. Lo Stretto** · Lanza · [SCRITTO] — Dubbio soffocato. Gancio: telefona a Elena.
 
-**47. Napoli, il Cerriglio** · Giulio · [NUOVO] — Giulio cerca il vecchio restauratore che lavorò con Arturo al Pio Monte; l'uomo ricorda il «gioco» e un Arturo giovane, allegro, diverso dal padre che Giulio conosceva. Cambiamento: Giulio scopre un padre che non ha mai visto. Gancio: «Tuo padre mi disse: se un giorno viene mio figlio, digli che il settimo gesto è quello che conta.»
+**47. Napoli, il Cerriglio** · Giulio · [NUOVO] · [SCRITTO] — Giulio cerca il vecchio restauratore che lavorò con Arturo al Pio Monte; l'uomo ricorda il «gioco» e un Arturo giovane, allegro, diverso dal padre che Giulio conosceva. Cambiamento: Giulio scopre un padre che non ha mai visto. Gancio: «Tuo padre mi disse: se un giorno viene mio figlio, digli che il settimo gesto è quello che conta.»
 
 **48. Pio Monte della Misericordia** · Giulio — Settimo enigma → Sant'Orsola. Gancio: nel cortile c'è sua madre.
 
