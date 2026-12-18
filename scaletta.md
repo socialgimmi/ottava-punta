@@ -30,7 +30,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **11. Via Notarbartolo** · Giulio · [NUOVO] · [SCRITTO] — Contro ogni prudenza Giulio vuole rivedere la casa dell'infanzia. Una vecchia vicina lo riconosce: Arturo era passato nell'autunno 2010, aveva chiesto di lui, aveva lasciato "una cosa per il bambino" a Elena (prepara la lettera). Cambiamento: il padre lo cercava. Gancio: lampeggianti in fondo alla via.
 
-**12. Oratorio, scena del crimine** · Lanza — Investigatore turbato; impronte di Giulio; caccia all'uomo; il nome Moretti sui siti di notizie (il cronista). Dettaglio: il rosario con la croce ottagona. Gancio: sorveglia porti e aeroporti «tutti tranne quelli piccoli, per ora».
+**12. Oratorio, scena del crimine** · Lanza · [SCRITTO] — Investigatore turbato; impronte di Giulio; caccia all'uomo; il nome Moretti sui siti di notizie (il cronista). Dettaglio: il rosario con la croce ottagona. Gancio: sorveglia porti e aeroporti «tutti tranne quelli piccoli, per ora».
 
 **13. Mondello, casa sicura** · Giulio — Scontro con Sofia, mezza verità. Gancio: «Suo padre non ha rubato quel quadro. Ma non le dirò cosa ha fatto finché non mi dimostrerà che sa leggerlo.»
 
