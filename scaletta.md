@@ -90,7 +90,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **39. Piazza Duomo** · Giulio · [SCRITTO] — Falsa alleanza. Gancio: «Da adesso, niente segreti tra noi.»
 
-**40. Roma, Verano** · Albani — Gancio: «Domani a quest'ora il mondo intero starà guardando.»
+**40. Roma, Verano** · Albani · [SCRITTO] — Gancio: «Domani a quest'ora il mondo intero starà guardando.»
 
 **41. Orecchio di Dionisio** · Giulio — Acustica e arrampicata; «Lazare, veni foras». Gancio: Lanza fotografa di nascosto.
 

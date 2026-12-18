@@ -7,9 +7,9 @@ Leggilo sempre per intero all'inizio di ogni sessione, poi leggi `bibbia.md` e `
 
 - Fasi 1, 2 e 3 **concluse e approvate**. Siamo in **Fase 4 – Scrittura**.
 - Scena di prova approvata (voce confermata).
-- Approvati e presenti nel Manoscritto: **Prologo, Capitoli 1–39** (Capitoli 1–4 in versione ampliata).
+- Approvati e presenti nel Manoscritto: **Prologo, Capitoli 1–40** (Capitoli 1–4 in versione ampliata).
 - **MODALITÀ AUTONOMA (decisa dall'autore dopo il cap. 10):** scrivere tutti i capitoli restanti, uno alla volta, **senza chiedere approvazione**. Ogni capitolo va direttamente in `testi/NN_capNN.txt` + `testi/indice.txt` + Manoscritto + artifact, con commit e push. L'autore rileggerà il libro nel suo complesso e chiederà le modifiche alla fine (Fase 5). La Bozza resta vuota. Dopo ogni capitolo aggiungi una riga di riepilogo in `bibbia.md` (sezione 11) e aggiorna il prossimo capitolo qui sotto.
-- **Prossimo pezzo da scrivere: Capitolo 40** (vedi `scaletta.md`).
+- **Prossimo pezzo da scrivere: Capitolo 41** (vedi `scaletta.md`).
 - Obiettivo di lunghezza: **circa 130.000 parole** (400–450 pagine stampate): 72 capitoli + prologo + epilogo, media **circa 1.750 parole** a capitolo.
 
 ## DECISIONI PRESE DURANTE IL LAVORO (prevalgono sulle istruzioni originali in caso di dubbio)
