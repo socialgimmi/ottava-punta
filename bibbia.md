@@ -1,5 +1,5 @@
 # BIBBIA DEL LIBRO – *Il segreto dell'ottava punta*
-*Aggiornata a: Fase 4 in corso — approvati Prologo e Capitoli 1–4 (versioni ampliate). Prossimo: Capitolo 5.*
+*Aggiornata a: Fase 4 in corso — approvati Prologo e Capitoli 1–4 (versioni ampliate). Capitolo 5 scritto, in attesa di approvazione.*
 
 ## 1. Premessa e tema
 Thriller nello stile di Dan Brown, in italiano, **circa 130.000 parole** (72 capitoli + prologo + epilogo, media circa 1.750 parole). La *Natività con i santi Lorenzo e Francesco* di Caravaggio, rubata a Palermo nel 1969, ricompare intatta nel suo oratorio con un biglietto del defunto Arturo Moretti nel telaio. Sotto la pittura c'è una croce ottagona nascosta: sette punte segnano le tappe dell'ultima fuga di Caravaggio, l'ottava è vuota e indica dove il pittore nascose la testimonianza della levatrice Salomè, sottratta all'Ordine nel 1608. Il restauratore Giulio Moretti deve trovarla prima che i Vigilanti di Albani la rivelino al mondo con un attentato durante la Messa della notte di Natale a San Pietro.
@@ -49,7 +49,7 @@ Thriller nello stile di Dan Brown, in italiano, **circa 130.000 parole** (72 cap
 - Il Sacrestano: esecutore di Albani, ex militare.
 - Ġużeppi Camilleri (89): nonno di Sofia, "il maltese" del 1969 (aveva detto ad Arturo: «Non è quello che c'è sopra che deve guardare»). Muore al cap. 36.
 - Mons. Pietro Valerio: Archivio Apostolico Vaticano, ex compagno di studi di Giulio, ambiguo, poi alleato.
-- Chiara Ruggeri: collega di Giulio all'Istituto, supporto tecnico, autrice delle scansioni.
+- Chiara Ruggeri: collega di Giulio all'Istituto, supporto tecnico, autrice delle scansioni. 36 anni, due figli piccoli, marito cuoco; l'unica all'Istituto che non evita Giulio ("non le fa perdere tempo con la cortesia"). Lo chiama "Moretti"; quando lo chiama "Giulio" è perché qualcosa non va. Diretta, ironica, mangia mentre lavora (mandarini). Lavora dal laboratorio di diagnostica dell'Istituto a Roma.
 - Elena Moretti: madre di Giulio, vive a Monteverde; custodisce la lettera di Arturo mai aperta.
 - Tonino: custode di Santa Maria della Pace (comparsa).
 - Il vecchio cronista: oltre 70 anni, scrisse il primo articolo sul furto nel 1969 per il *Giornale di Sicilia*; riconosce Giulio davanti all'oratorio.
@@ -82,6 +82,12 @@ Ogni punta è legata a una Beatitudine e si legge con il «gioco dei pentimenti�
 - Foto della scena del 1969: macchie descritte come "cera" nel verbale, mai analizzate; Giulio capisce che sono gocce di un liquido (sangue) cadute da qualcuno in movimento verso la porta. Lanza non commenta.
 - Il Comando TPC è nato il 3 maggio 1969 ("il peccato originale" del Comando).
 - Le leggende sulla tela (stalla, topi e maiali, collezionista svizzero, tappeto di un boss) e i collaboratori di giustizia con versioni incompatibili.
+- **Cap. 5:** Arturo nel 2010 fu visto da un ex collega della Soprintendenza in via Maqueda (ottobre 2010); chiamato per nome, finse di non sentire ed entrò in una farmacia. Segnalazione arrivata settimane dopo il funerale, ignorata. Giulio non lo sapeva.
+- Il soprintendente ha convocato la stampa per il 22 dicembre a mezzogiorno.
+- La tela è nel laboratorio regionale di restauro (piano terra di un ex convento, a pochi isolati dalla cattedrale). Tecnica del laboratorio senza nome (capelli fermati con una matita); il collega esperto del software è in ferie fino all'Epifania, perciò Chiara ricompone le immagini da Roma in videochiamata.
+- Riflettografia IR: oltre 300 riquadri. Caravaggio non disegnava (solo incisioni col manico del pennello, visibili in luce radente). Pentimento sull'ala destra dell'angelo (prima più aperta): Giulio sente riaffiorare per un attimo il «gioco» (non lo ricorda ancora: cap. 8).
+- Sotto la pittura: linee a carbone tracciate col righello che passano per punti precisi della composizione (mano della Madonna, cartiglio dell'angelo, saio di san Francesco). Al centro, dal punto in cui il Bambino tocca la paglia, una croce a otto punte (croce ottagona). Il quadro è una mappa.
+- **Seme:** Lanza chiede a Chiara di caricare *tutte* le immagini sul server del Comando, con credenziali sue («catena di custodia»): prepara capp. 6 e 16. Durante la scoperta Lanza telefona nel corridoio; rientra in silenzio quando appare la croce.
 
 ## 7. Cronologia
 - 1606 fuga di Caravaggio da Roma · 1607 Malta · luglio 1608 cavaliere, *Decollazione* · agosto–ottobre 1608 Guva, evasione con il documento · 1° dicembre 1608 espulsione · 1608–1609 Sicilia (*Natività* datata 1609) · ottobre 1609 Cerriglio · 18 luglio 1610 morte a Porto Ercole.
@@ -96,4 +102,5 @@ Presente (storia principale) / passato remoto (prologo). Terza persona, focalizz
 
 ## 10. Fili narrativi
 **Aperti (con punto di chiusura):** perché Arturo era lì nel 1969 (cap. 52) · chi diede la chiave al ladro del 1969 (capp. 52/57) · le macchie di sangue del 1969 (cap. 52/57) · il padre di Albani e la cicatrice (cap. 57) · Giulio manovrato da Albani (cap. 34) · Lanza traditore (cap. 50) · il «gioco dei pentimenti» (cap. 8) · il viaggio di Arturo nel 2010 (capp. 11, 49) · il contenuto del documento (cap. 69) · la terza strada (cap. 72) · le vertigini (cap. 66) · la mano ferita (cap. 70 ed epilogo) · il cronista che rimette il nome Moretti sui giornali (cap. 12 e seguenti).
+**Aperti dal cap. 5:** le linee della mappa e i punti che toccano (cap. 6) · le immagini consegnate a Lanza (capp. 6, 16).
 **Chiusi nel testo:** nessuno.

@@ -16,7 +16,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **4. Palermo, caserma** · Giulio · [SCRITTO] — Il fascicolo del 1969, la foto segnaletica di Arturo, le macchie che non sono cera, l'alibi mancante. Gancio: «Nell'autunno del 2010 suo padre è stato visto qui. Lei lo sapeva?»
 
-**5. Palermo, laboratorio di restauro** · Giulio — Riflettografia infrarossa pretesa da Giulio; Chiara elabora le immagini da Roma; sotto la pittura un disegno estraneo. Cambiamento: il quadro è una mappa. Gancio: compare una croce a otto punte.
+**5. Palermo, laboratorio di restauro** · Giulio · [IN BOZZA] — Riflettografia infrarossa pretesa da Giulio; Chiara elabora le immagini da Roma; sotto la pittura un disegno estraneo. Cambiamento: il quadro è una mappa. Gancio: compare una croce a otto punte.
 
 **6. Il laboratorio, di notte** · Giulio · [NUOVO] — Giulio resta solo con la tela; studia le sette punte segnate e l'ottava vuota; nessun significato evidente. Chiara lo chiama: qualcuno ha scaricato da remoto i file della riflettografia con credenziali del Comando. Cambiamento: Giulio capisce che non è l'unico a leggere la mappa. Gancio: Chiara: «Chi altro sta guardando il tuo quadro, Giulio?»
 
