@@ -110,7 +110,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **49. Napoli** · Giulio · [SCRITTO] — Elena, la notte del 1969, la lettera mai aperta. Gancio: «Lanza era a Mdina prima di noi. Giulio, ascoltami.»
 
-**50. Gallerie d'Italia, via Toledo** · Giulio — Ultimo indizio → Porto Ercole; Lanza getta la maschera; Sofia presa. Gancio: «Mi dispiace, Giulio. Davvero.»
+**50. Gallerie d'Italia, via Toledo** · Giulio · [SCRITTO] — Ultimo indizio → Porto Ercole; Lanza getta la maschera; Sofia presa. Gancio: «Mi dispiace, Giulio. Davvero.»
 
 **51. Via Toledo** · Giulio · [NUOVO] — Fuga tra la folla delle compere di Natale, tra luminarie e bancarelle, con il Sacrestano alle calcagna; Giulio lo semina nei Quartieri. Cambiamento: è solo. Gancio: in tasca, intatta, la lettera del padre.
 

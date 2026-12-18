@@ -48,3 +48,4 @@ Capitolo 46||46_cap46.txt
 Capitolo 47||47_cap47.txt
 Capitolo 48||48_cap48.txt
 Capitolo 49||49_cap49.txt
+Capitolo 50||50_cap50.txt
