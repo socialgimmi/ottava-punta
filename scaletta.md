@@ -116,7 +116,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **52. Quartieri Spagnoli — IL MOMENTO PIÙ BUIO** · Giulio · [SCRITTO] — La lettera di Arturo: la verità sul 1969. Gancio: «È dove lui smise di fuggire.»
 
-**53. Roma** · Albani — Confronto con Sofia. Gancio: «Dottor Moretti. Parliamo di Sofia.»
+**53. Roma** · Albani · [SCRITTO] — Confronto con Sofia. Gancio: «Dottor Moretti. Parliamo di Sofia.»
 
 **54. Porto Ercole, alba del 24** · Giulio — Sant'Erasmo, la Rocca, la cassetta di piombo; Giulio legge (il lettore no). Gancio: squilla il telefono.
 
