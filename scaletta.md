@@ -24,7 +24,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **8. Palermo, albergo, notte** · Giulio · [SCRITTO] — Respiro; riaffiora il ricordo del «gioco dei pentimenti» (il padre, la lente, «cerca dove il pittore ha cambiato idea»); ascolta il messaggio, appuntamento alle 23 all'oratorio. Gancio: esce da solo, senza avvertire Lanza.
 
-**9. Oratorio, ore 23** · Giulio — Saverio morto ai piedi dell'altare con una croce ottagona incisa sulla mano; Giulio lo tocca; sirene; Sofia esce dal buio. Gancio: «Se resta qui, domattina l'assassino è lei. Come suo padre.»
+**9. Oratorio, ore 23** · Giulio · [IN BOZZA] — Saverio morto ai piedi dell'altare con una croce ottagona incisa sulla mano; Giulio lo tocca; sirene; Sofia esce dal buio. Gancio: «Se resta qui, domattina l'assassino è lei. Come suo padre.»
 
 **10. La Kalsa** · Giulio — Fuga tra i vicoli, polizia e Sacrestano. Gancio: Sofia mostra la foto di suo nonno con Arturo, La Valletta, 1974.
 
