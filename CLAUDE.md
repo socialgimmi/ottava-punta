@@ -7,8 +7,8 @@ Leggilo sempre per intero all'inizio di ogni sessione, poi leggi `bibbia.md` e `
 
 - Fasi 1, 2 e 3 **concluse e approvate**. Siamo in **Fase 4 – Scrittura**.
 - Scena di prova approvata (voce confermata).
-- Approvati e presenti nel Manoscritto: **Prologo, Capitoli 1–5** (Capitoli 1–4 in versione ampliata).
-- **Capitolo 6 scritto, in attesa di approvazione** (`lavoro/cap06.txt`, circa 1.860 parole, nella Bozza). Dopo l'approvazione: spostarlo in `testi/`, aggiornare indice e Manoscritto, poi scrivere il **Capitolo 7**.
+- Approvati e presenti nel Manoscritto: **Prologo, Capitoli 1–6** (Capitoli 1–4 in versione ampliata).
+- **Prossimo pezzo da scrivere: Capitolo 7** (vedi `scaletta.md`).
 - Obiettivo di lunghezza: **circa 130.000 parole** (400–450 pagine stampate): 72 capitoli + prologo + epilogo, media **circa 1.750 parole** a capitolo.
 
 ## DECISIONI PRESE DURANTE IL LAVORO (prevalgono sulle istruzioni originali in caso di dubbio)
@@ -32,7 +32,7 @@ Leggilo sempre per intero all'inizio di ogni sessione, poi leggi `bibbia.md` e `
 - Dopo ogni capitolo approvato aggiorna `bibbia.md` (nuovi dettagli, fili aperti/chiusi) e la sezione STATO DEL LAVORO qui sopra.
 - **Sessioni nel browser (Claude Code nel cloud):** al termine di ogni consegna fai commit e push, così l'autore può scaricare i .docx da GitHub. Ricorda all'autore di unire (merge) il ramo quando un gruppo di capitoli è approvato, oppure di avviare la sessione successiva partendo dall'ultimo ramo.
 - Conta le parole con `wc -w lavoro/capNN.txt`.
-- **Anteprima a lato (richiesta dell'autore):** dopo ogni aggiornamento del Manoscritto esegui anche `node anteprima.js` e invia all'autore `Il segreto dell'ottava punta - Manoscritto (anteprima).html` con SendUserFile (display: render), così può seguire il libro confermato in un pannello laterale. A inizio sessione invialo subito.
+- **Pagina di lettura a lato (richiesta dell'autore):** `Il segreto dell'ottava punta - Lettura.html` mostra il libro impaginato come un volume pronto per la stampa (formato 15×21 cm, EB Garamond incorporato, testatine, numeri di pagina, capolettera), con due schede: **Manoscritto** (solo parti approvate) e **Bozza** (il pezzo da approvare). Si rigenera da sola con `node manoscritto.js` e `node bozza.js` (script `strumenti/anteprima.js`; `bozza.js` registra il pezzo corrente in `lavoro/bozza.json`). **Ogni volta che cambia la Bozza o il Manoscritto, invia il file all'autore con SendUserFile (display: render)**, così resta aperto nel pannello laterale. Inviala anche a inizio sessione.
 
 ---
 

@@ -9,4 +9,4 @@ const frontespizio = [
   new Paragraph({ alignment: AlignmentType.CENTER, children: [new TextRun({ text: "Romanzo", font: "Garamond", size: 28, italics: true })] }),
 ];
 const children = [...frontespizio, ...righe.flatMap(r => { const [titolo, sotto, file] = r.split('|'); return chapter(titolo, sotto, fs.readFileSync(path.join(root, 'testi', file), 'utf8')); })];
-Packer.toBuffer(makeDoc(children)).then(b => fs.writeFileSync(path.join(root, "Il segreto dell'ottava punta - Manoscritto.docx"), b));
+Packer.toBuffer(makeDoc(children)).then(b => { fs.writeFileSync(path.join(root, "Il segreto dell'ottava punta - Manoscritto.docx"), b); require('./anteprima'); });

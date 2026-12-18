@@ -18,7 +18,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **5. Palermo, laboratorio di restauro** · Giulio · [SCRITTO] — Riflettografia infrarossa pretesa da Giulio; Chiara elabora le immagini da Roma; sotto la pittura un disegno estraneo. Cambiamento: il quadro è una mappa. Gancio: compare una croce a otto punte.
 
-**6. Il laboratorio, di notte** · Giulio · [NUOVO] · [IN BOZZA] — Giulio resta solo con la tela; studia le sette punte segnate e l'ottava vuota; nessun significato evidente. Chiara lo chiama: qualcuno ha scaricato da remoto i file della riflettografia con credenziali del Comando. Cambiamento: Giulio capisce che non è l'unico a leggere la mappa. Gancio: Chiara: «Chi altro sta guardando il tuo quadro, Giulio?»
+**6. Il laboratorio, di notte** · Giulio · [NUOVO] · [SCRITTO] — Giulio resta solo con la tela; studia le sette punte segnate e l'ottava vuota; nessun significato evidente. Chiara lo chiama: qualcuno ha scaricato da remoto i file della riflettografia con credenziali del Comando. Cambiamento: Giulio capisce che non è l'unico a leggere la mappa. Gancio: Chiara: «Chi altro sta guardando il tuo quadro, Giulio?»
 
 **7. Palermo** · Sacrestano — Osserva il laboratorio, segue Saverio sconvolto. Gancio: Saverio lascia un messaggio a Giulio: «Io l'ho visto, chi l'ha portata.»
 
