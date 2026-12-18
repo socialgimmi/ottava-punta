@@ -84,7 +84,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 ## ATTO II-b – 23 dicembre – alba del 24 (capp. 37–55)
 
-**37. Canale di Sicilia** · Giulio — Gancio: «So cos'è il documento. L'ho sempre saputo.»
+**37. Canale di Sicilia** · Giulio · [SCRITTO] — Gancio: «So cos'è il documento. L'ho sempre saputo.»
 
 **38. Siracusa, Santa Lucia** · Giulio — Luce radente. Gancio: Lanza in Piazza Duomo.
 
