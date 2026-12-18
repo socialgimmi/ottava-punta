@@ -112,7 +112,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **50. Gallerie d'Italia, via Toledo** · Giulio · [SCRITTO] — Ultimo indizio → Porto Ercole; Lanza getta la maschera; Sofia presa. Gancio: «Mi dispiace, Giulio. Davvero.»
 
-**51. Via Toledo** · Giulio · [NUOVO] — Fuga tra la folla delle compere di Natale, tra luminarie e bancarelle, con il Sacrestano alle calcagna; Giulio lo semina nei Quartieri. Cambiamento: è solo. Gancio: in tasca, intatta, la lettera del padre.
+**51. Via Toledo** · Giulio · [NUOVO] · [SCRITTO] — Fuga tra la folla delle compere di Natale, tra luminarie e bancarelle, con il Sacrestano alle calcagna; Giulio lo semina nei Quartieri. Cambiamento: è solo. Gancio: in tasca, intatta, la lettera del padre.
 
 **52. Quartieri Spagnoli — IL MOMENTO PIÙ BUIO** · Giulio — La lettera di Arturo: la verità sul 1969. Gancio: «È dove lui smise di fuggire.»
 
