@@ -48,7 +48,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **19. La Valletta, alba** · Giulio · [SCRITTO] — Gancio: il mandato d'arresto europeo in TV.
 
-**20. Concattedrale, oratorio** · Giulio — La *Decollazione*, la firma nel sangue; serve una camera a infrarossi. Gancio: «Mi serve stanotte.»
+**20. Concattedrale, oratorio** · Giulio · [SCRITTO] — La *Decollazione*, la firma nel sangue; serve una camera a infrarossi. Gancio: «Mi serve stanotte.»
 
 **21. Roma** · Albani — Telefonata con Lanza; frammento dello scandalo. Gancio: «A Mdina c'è ancora un vecchio che sa troppo.»
 
