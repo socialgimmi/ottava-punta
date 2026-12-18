@@ -26,3 +26,4 @@ Capitolo 24||24_cap24.txt
 Capitolo 25||25_cap25.txt
 Capitolo 26||26_cap26.txt
 Capitolo 27||27_cap27.txt
+Capitolo 28||28_cap28.txt

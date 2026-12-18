@@ -64,7 +64,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **27. Malta** · Lanza · [SCRITTO] — Arriva, ispeziona; fotografa lo schermo della camera e lo invia. Gancio: la foto parte verso un numero senza nome.
 
-**28. Grand Harbour** · Giulio — Sofia gli medica la mano; padri e nonni. Gancio: «Dopo il forte ti porto da mio nonno.»
+**28. Grand Harbour** · Giulio · [SCRITTO] — Sofia gli medica la mano; padri e nonni. Gancio: «Dopo il forte ti porto da mio nonno.»
 
 **29. Forte Sant'Angelo, la Guva** · Giulio — Vertigini; graffito «Beati qui lugent». Gancio: la corda sparisce.
 
