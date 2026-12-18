@@ -50,7 +50,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **20. Concattedrale, oratorio** · Giulio · [SCRITTO] — La *Decollazione*, la firma nel sangue; serve una camera a infrarossi. Gancio: «Mi serve stanotte.»
 
-**21. Roma** · Albani — Telefonata con Lanza; frammento dello scandalo. Gancio: «A Mdina c'è ancora un vecchio che sa troppo.»
+**21. Roma** · Albani · [SCRITTO] — Telefonata con Lanza; frammento dello scandalo. Gancio: «A Mdina c'è ancora un vecchio che sa troppo.»
 
 **22. Biblioteca Nazionale** · Sofia — Inventario del 1608: *testimonium Salomes obstetricis* mancante; lo tace. Gancio: sigla *A.M. 1974*.
 
