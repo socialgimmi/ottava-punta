@@ -54,7 +54,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **22. Biblioteca Nazionale** · Sofia · [SCRITTO] — Inventario del 1608: *testimonium Salomes obstetricis* mancante; lo tace. Gancio: sigla *A.M. 1974*.
 
-**23. Sliema, la casa di Sofia** · Giulio · [NUOVO] — Si nascondono di giorno nell'appartamento di Sofia: libri, nessuna foto di famiglia recente, segni dei Custodi. Primo momento intimo; Giulio intravede chi è lei. Cambiamento: la diffidenza si incrina. Gancio: Giulio trova tra le carte di Sofia una fotocopia della foto segnaletica di Arturo: lei sapeva tutto di lui prima di incontrarlo.
+**23. Sliema, la casa di Sofia** · Giulio · [NUOVO] · [SCRITTO] — Si nascondono di giorno nell'appartamento di Sofia: libri, nessuna foto di famiglia recente, segni dei Custodi. Primo momento intimo; Giulio intravede chi è lei. Cambiamento: la diffidenza si incrina. Gancio: Giulio trova tra le carte di Sofia una fotocopia della foto segnaletica di Arturo: lei sapeva tutto di lui prima di incontrarlo.
 
 **24. La sala di lettura** · Giulio · [NUOVO] — Con Sofia studia gli atti del processo dell'Ordine contro Caravaggio (1608): l'evasione, l'espulsione, un oggetto "sottratto" mai nominato. Cambiamento: Caravaggio non è fuggito per una rissa. Gancio: un usciere li riconosce e prende il telefono.
 
