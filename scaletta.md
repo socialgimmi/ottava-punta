@@ -42,7 +42,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **17. Pozzallo, alba del 22** · Giulio · [SCRITTO] — Posto di blocco, peschereccio dei Custodi, pattuglia. Gancio: si stacca dal molo mentre i lampeggianti illuminano la banchina.
 
-**18. Il Canale di Malta** · Giulio — Traversata, la fuga di Caravaggio nel 1608 in senso inverso. Gancio: «Bentornata a casa, Sofia.»
+**18. Il Canale di Malta** · Giulio · [SCRITTO] — Traversata, la fuga di Caravaggio nel 1608 in senso inverso. Gancio: «Bentornata a casa, Sofia.»
 
 ## ATTO II-a – Malta, 22 dicembre (capp. 19–36)
 
