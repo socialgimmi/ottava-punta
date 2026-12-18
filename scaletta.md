@@ -102,7 +102,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **45. Il traghetto sullo Stretto** · Giulio · [NUOVO] · [SCRITTO] — La polizia sale a bordo per un controllo; Lanza li copre con il tesserino e una bugia. Giulio gli è grato. Cambiamento: la fiducia in Lanza è al massimo. Gancio: Sofia, a bassa voce: «Chiediti perché nessuno ci ha mai presi quando c'era lui.»
 
-**46. Lo Stretto** · Lanza — Dubbio soffocato. Gancio: telefona a Elena.
+**46. Lo Stretto** · Lanza · [SCRITTO] — Dubbio soffocato. Gancio: telefona a Elena.
 
 **47. Napoli, il Cerriglio** · Giulio · [NUOVO] — Giulio cerca il vecchio restauratore che lavorò con Arturo al Pio Monte; l'uomo ricorda il «gioco» e un Arturo giovane, allegro, diverso dal padre che Giulio conosceva. Cambiamento: Giulio scopre un padre che non ha mai visto. Gancio: «Tuo padre mi disse: se un giorno viene mio figlio, digli che il settimo gesto è quello che conta.»
 
