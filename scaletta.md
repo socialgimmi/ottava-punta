@@ -100,7 +100,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **44. Messina** · Giulio · [SCRITTO] — *Resurrezione di Lazzaro*; le sette opere = le sette punte. Gancio: «A Napoli c'è una sorpresa per lei.»
 
-**45. Il traghetto sullo Stretto** · Giulio · [NUOVO] — La polizia sale a bordo per un controllo; Lanza li copre con il tesserino e una bugia. Giulio gli è grato. Cambiamento: la fiducia in Lanza è al massimo. Gancio: Sofia, a bassa voce: «Chiediti perché nessuno ci ha mai presi quando c'era lui.»
+**45. Il traghetto sullo Stretto** · Giulio · [NUOVO] · [SCRITTO] — La polizia sale a bordo per un controllo; Lanza li copre con il tesserino e una bugia. Giulio gli è grato. Cambiamento: la fiducia in Lanza è al massimo. Gancio: Sofia, a bassa voce: «Chiediti perché nessuno ci ha mai presi quando c'era lui.»
 
 **46. Lo Stretto** · Lanza — Dubbio soffocato. Gancio: telefona a Elena.
 
