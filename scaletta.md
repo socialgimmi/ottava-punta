@@ -130,7 +130,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **58. Istituto Centrale per il Restauro** · Giulio · [SCRITTO] — Scansione multispettrale; la riga di Caravaggio nel margine. Gancio: una volante sotto la finestra.
 
-**59. La fuga dall'Istituto** · Giulio · [NUOVO] — Non sono carabinieri: sono uomini dei Vigilanti travestiti, vogliono le scansioni. Giulio e Chiara fuggono per i laboratori e i depositi; le scansioni vengono messe al sicuro. Cambiamento: la terza strada ha ora uno strumento. Gancio: Chiara: «Hanno l'indirizzo di tua madre.»
+**59. La fuga dall'Istituto** · Giulio · [NUOVO] · [SCRITTO] — Non sono carabinieri: sono uomini dei Vigilanti travestiti, vogliono le scansioni. Giulio e Chiara fuggono per i laboratori e i depositi; le scansioni vengono messe al sicuro. Cambiamento: la terza strada ha ora uno strumento. Gancio: Chiara: «Hanno l'indirizzo di tua madre.»
 
 **60. Roma, una chiesa di quartiere** · Lanza — Sorveglia Elena; il dubbio cresce. Gancio: «Alle 22:20 commuti il segnale.»
 
