@@ -142,7 +142,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **64. Vaticano** · Sofia · [SCRITTO] — Il segno: croce con l'ottava punta cancellata. Gancio: la portano su, nella cupola.
 
-**65. Piazza e Basilica** · Giulio — La Messa comincia. Gancio: «Salga. Da quassù il cielo è più vicino.»
+**65. Piazza e Basilica** · Giulio · [SCRITTO] — La Messa comincia. Gancio: «Salga. Da quassù il cielo è più vicino.»
 
 **66. Tra le due calotte** · Giulio — Le vertigini superate. Gancio: il ballatoio, Albani e Sofia.
 
