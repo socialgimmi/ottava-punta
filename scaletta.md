@@ -140,7 +140,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **63. Vaticano, sera** · Giulio · [SCRITTO] — Infiltrazione. Gancio: la cassa diretta al ballatoio.
 
-**64. Vaticano** · Sofia — Il segno: croce con l'ottava punta cancellata. Gancio: la portano su, nella cupola.
+**64. Vaticano** · Sofia · [SCRITTO] — Il segno: croce con l'ottava punta cancellata. Gancio: la portano su, nella cupola.
 
 **65. Piazza e Basilica** · Giulio — La Messa comincia. Gancio: «Salga. Da quassù il cielo è più vicino.»
 
