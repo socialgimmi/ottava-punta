@@ -156,7 +156,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **71. Vaticano, notte di Natale** · Giulio · [SCRITTO] — Le ultime parole di Lanza raccolte da Valerio e il suo telefono scagionano Giulio; Albani arrestato. Gancio: «E adesso, che cosa vuole farne?»
 
-**72. Roma, mattina di Natale** · Giulio — La terza strada: Biblioteca Vaticana + commissione + scansioni pubbliche; Sofia scioglie i Custodi; la verità su Arturo. Gancio: «Vieni con me a Palermo. Ti devo far vedere una cosa.»
+**72. Roma, mattina di Natale** · Giulio · [SCRITTO] — La terza strada: Biblioteca Vaticana + commissione + scansioni pubbliche; Sofia scioglie i Custodi; la verità su Arturo. Gancio: «Vieni con me a Palermo. Ti devo far vedere una cosa.»
 
 ## EPILOGO – Palermo, primavera · Giulio
 Il restauro della *Natività* con la mano che non è più quella di prima; Elena, forse Sofia (rapporto aperto). Il biglietto di risposta nel telaio. Tempo verbale: da decidere.
