@@ -146,7 +146,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **66. Tra le due calotte** · Giulio · [SCRITTO] — Le vertigini superate. Gancio: il ballatoio, Albani e Sofia.
 
-**67. Il ballatoio** · Giulio — Duello di idee; consegna l'originale. Gancio: «Adesso il mondo ascolterà.»
+**67. Il ballatoio** · Giulio · [SCRITTO] — Duello di idee; consegna l'originale. Gancio: «Adesso il mondo ascolterà.»
 
 **68. La regia** · Lanza — Non commuta il segnale; gli sparano; muore. Gancio: «Ditegli che mi dispiace. Davvero, stavolta.»
 

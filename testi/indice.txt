@@ -65,3 +65,4 @@ Capitolo 63||63_cap63.txt
 Capitolo 64||64_cap64.txt
 Capitolo 65||65_cap65.txt
 Capitolo 66||66_cap66.txt
+Capitolo 67||67_cap67.txt
