@@ -144,7 +144,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **65. Piazza e Basilica** · Giulio · [SCRITTO] — La Messa comincia. Gancio: «Salga. Da quassù il cielo è più vicino.»
 
-**66. Tra le due calotte** · Giulio — Le vertigini superate. Gancio: il ballatoio, Albani e Sofia.
+**66. Tra le due calotte** · Giulio · [SCRITTO] — Le vertigini superate. Gancio: il ballatoio, Albani e Sofia.
 
 **67. Il ballatoio** · Giulio — Duello di idee; consegna l'originale. Gancio: «Adesso il mondo ascolterà.»
 
