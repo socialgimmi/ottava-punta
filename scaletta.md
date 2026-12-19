@@ -148,7 +148,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **67. Il ballatoio** · Giulio · [SCRITTO] — Duello di idee; consegna l'originale. Gancio: «Adesso il mondo ascolterà.»
 
-**68. La regia** · Lanza — Non commuta il segnale; gli sparano; muore. Gancio: «Ditegli che mi dispiace. Davvero, stavolta.»
+**68. La regia** · Lanza · [SCRITTO] — Non commuta il segnale; gli sparano; muore. Gancio: «Ditegli che mi dispiace. Davvero, stavolta.»
 
 **69. Il ballatoio — LA RIVELAZIONE** · Giulio — Albani legge la testimonianza di Salomè; le ultime righe lo fermano. Gancio: spia rossa spenta; il Sacrestano con il detonatore.
 
