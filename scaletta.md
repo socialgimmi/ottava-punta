@@ -154,7 +154,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **70. Il ballatoio — CLIMAX** · Giulio · [SCRITTO] — Lotta sulla ringhiera con la mano ferita; l'innesco nella cassa; Albani strappa il detonatore; Gendarmeria. Gancio: sale il *Gloria*.
 
-**71. Vaticano, notte di Natale** · Giulio — Le ultime parole di Lanza raccolte da Valerio e il suo telefono scagionano Giulio; Albani arrestato. Gancio: «E adesso, che cosa vuole farne?»
+**71. Vaticano, notte di Natale** · Giulio · [SCRITTO] — Le ultime parole di Lanza raccolte da Valerio e il suo telefono scagionano Giulio; Albani arrestato. Gancio: «E adesso, che cosa vuole farne?»
 
 **72. Roma, mattina di Natale** · Giulio — La terza strada: Biblioteca Vaticana + commissione + scansioni pubbliche; Sofia scioglie i Custodi; la verità su Arturo. Gancio: «Vieni con me a Palermo. Ti devo far vedere una cosa.»
 

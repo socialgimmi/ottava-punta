@@ -69,3 +69,4 @@ Capitolo 67||67_cap67.txt
 Capitolo 68||68_cap68.txt
 Capitolo 69||69_cap69.txt
 Capitolo 70||70_cap70.txt
+Capitolo 71||71_cap71.txt
