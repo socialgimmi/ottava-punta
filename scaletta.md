@@ -118,7 +118,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **53. Roma** · Albani · [SCRITTO] — Confronto con Sofia. Gancio: «Dottor Moretti. Parliamo di Sofia.»
 
-**54. Porto Ercole, alba del 24** · Giulio — Sant'Erasmo, la Rocca, la cassetta di piombo; Giulio legge (il lettore no). Gancio: squilla il telefono.
+**54. Porto Ercole, mattina del 24** · Giulio · [SCRITTO] — Sant'Erasmo, la Rocca, la cassetta di piombo; Giulio legge (il lettore no). Gancio: squilla il telefono.
 
 **55. La spiaggia** · Giulio — L'ultimatum. Gancio: «Ci vediamo a mezzanotte, dottor Moretti. Sotto la cupola.»
 
