@@ -134,7 +134,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **60. Roma, una chiesa di quartiere** · Lanza · [SCRITTO] — Sorveglia Elena; il dubbio cresce. Gancio: «Alle 22:20 commuti il segnale.»
 
-**61. Monteverde** · Giulio · [NUOVO] — Giulio porta via la madre sotto sorveglianza; Lanza li vede e non interviene (seme del riscatto). Madre e figlio, per la prima volta, parlano di Arturo senza silenzi. Cambiamento: Giulio non è più solo con il padre. Gancio: Elena: «Vai. E stavolta torna.»
+**61. Monteverde** · Giulio · [NUOVO] · [SCRITTO] — Giulio porta via la madre sotto sorveglianza; Lanza li vede e non interviene (seme del riscatto). Madre e figlio, per la prima volta, parlano di Arturo senza silenzi. Cambiamento: Giulio non è più solo con il padre. Gancio: Elena: «Vai. E stavolta torna.»
 
 **62. Archivio Apostolico Vaticano** · Giulio · [NUOVO] — Con Valerio, tra i documenti del perdono di Scipione Borghese, conferma dell'ultimo viaggio di Caravaggio; Valerio sceglie da che parte stare e gli procura l'accesso. Gancio: Valerio gli porge un pass della Fabbrica di San Pietro: «Da qui in poi, sei un tecnico.»
 
