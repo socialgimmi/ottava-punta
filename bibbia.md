@@ -205,4 +205,5 @@ Presente (storia principale) / passato remoto (prologo). Terza persona, focalizz
 - **Cap. 70:** la navata canta l'*Adeste fideles*; il *Gloria in excelsis* resta un pensiero di Giulio legato al cartiglio.
 - **Augusto** ha 74 anni (sale nella cupola da 58). La donna del Governatorato ha visto passare quattro papi.
 - **Sofia** lavora da quindici anni alla Biblioteca Nazionale della Valletta. Chiara ha una figlia (la più grande) e un bambino di tre anni.
-- Sfoltiti i tic: «Una pausa» (da 56 a 34), «la faccia larga e quieta» (da 8 a 4), «con tutte e due le mani» (da 14 a 8).
+- Sfoltiti i tic (due passate): «Una pausa» (da 56 a 7), «non risponde.» come battuta (da 43 a 25), «dice, piano» (−18), «Poi» doppio nello stesso paragrafo (−20), «non respira/smette di respirare» (da 10 a 4), «la faccia larga e quieta» (da 8 a 4), «con tutte e due le mani» (da 14 a 8).
+- **Epilogo al presente:** confermato dall'autore.
