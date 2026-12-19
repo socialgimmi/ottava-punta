@@ -120,7 +120,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **54. Porto Ercole, mattina del 24** · Giulio · [SCRITTO] — Sant'Erasmo, la Rocca, la cassetta di piombo; Giulio legge (il lettore no). Gancio: squilla il telefono.
 
-**55. La spiaggia** · Giulio — L'ultimatum. Gancio: «Ci vediamo a mezzanotte, dottor Moretti. Sotto la cupola.»
+**55. La spiaggia** · Giulio · [SCRITTO] — L'ultimatum. Gancio: «Ci vediamo a mezzanotte, dottor Moretti. Sotto la cupola.»
 
 ## ATTO III – 24–25 dicembre (capp. 56–72)
 
