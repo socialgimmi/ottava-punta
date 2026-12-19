@@ -58,3 +58,4 @@ Capitolo 56||56_cap56.txt
 Capitolo 57||57_cap57.txt
 Capitolo 58||58_cap58.txt
 Capitolo 59||59_cap59.txt
+Capitolo 60||60_cap60.txt
