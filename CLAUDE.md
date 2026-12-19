@@ -9,7 +9,7 @@ Leggilo sempre per intero all'inizio di ogni sessione, poi leggi `bibbia.md` e `
 - Scena di prova approvata (voce confermata).
 - Approvati e presenti nel Manoscritto: **Prologo, Capitoli 1–72, Epilogo** (prima stesura completa) (Capitoli 1–4 in versione ampliata).
 - **MODALITÀ AUTONOMA (decisa dall'autore dopo il cap. 10):** scrivere tutti i capitoli restanti, uno alla volta, **senza chiedere approvazione**. Ogni capitolo va direttamente in `testi/NN_capNN.txt` + `testi/indice.txt` + Manoscritto + artifact, con commit e push. L'autore rileggerà il libro nel suo complesso e chiederà le modifiche alla fine (Fase 5). La Bozza resta vuota. Dopo ogni capitolo aggiungi una riga di riepilogo in `bibbia.md` (sezione 11) e aggiorna il prossimo capitolo qui sotto.
-- **Prima stesura CONCLUSA.** Prossimo passo: **Fase 5 – Revisione complessiva**, su indicazione dell’autore. Epilogo scritto al presente (scelta da confermare con l’autore).
+- **Prima stesura CONCLUSA.** **Fase 5 in corso:** prima rilettura completa fatta (note in `lavoro/revisione_fase5.md`); l'autore ha approvato e sono state applicate tutte le correzioni di continuità e lo sfoltimento dei tic (riepilogo in `bibbia.md`, sezione 12). Restano da decidere con l'autore: tempo verbale dell'Epilogo, eventuali scene in più nei capp. 30 e 55. Epilogo scritto al presente (scelta da confermare con l’autore).
 - Obiettivo di lunghezza: **circa 130.000 parole** (400–450 pagine stampate): 72 capitoli + prologo + epilogo, media **circa 1.750 parole** a capitolo.
 
 ## DECISIONI PRESE DURANTE IL LAVORO (prevalgono sulle istruzioni originali in caso di dubbio)
