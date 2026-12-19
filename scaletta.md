@@ -128,7 +128,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **57. Roma** · Albani · [SCRITTO] — Racconta a Sofia del padre sfregiato nel 1969. Gancio: «Il padre di Giulio ha sfregiato il mio. Stanotte i figli chiudono il conto.»
 
-**58. Istituto Centrale per il Restauro** · Giulio — Scansione multispettrale; la riga di Caravaggio nel margine. Gancio: una volante sotto la finestra.
+**58. Istituto Centrale per il Restauro** · Giulio · [SCRITTO] — Scansione multispettrale; la riga di Caravaggio nel margine. Gancio: una volante sotto la finestra.
 
 **59. La fuga dall'Istituto** · Giulio · [NUOVO] — Non sono carabinieri: sono uomini dei Vigilanti travestiti, vogliono le scansioni. Giulio e Chiara fuggono per i laboratori e i depositi; le scansioni vengono messe al sicuro. Cambiamento: la terza strada ha ora uno strumento. Gancio: Chiara: «Hanno l'indirizzo di tua madre.»
 
