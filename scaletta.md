@@ -138,7 +138,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **62. Archivio Apostolico Vaticano** · Giulio · [NUOVO] · [SCRITTO] — Con Valerio, tra i documenti del perdono di Scipione Borghese, conferma dell'ultimo viaggio di Caravaggio; Valerio sceglie da che parte stare e gli procura l'accesso. Gancio: Valerio gli porge un pass della Fabbrica di San Pietro: «Da qui in poi, sei un tecnico.»
 
-**63. Vaticano, sera** · Giulio — Infiltrazione. Gancio: la cassa diretta al ballatoio.
+**63. Vaticano, sera** · Giulio · [SCRITTO] — Infiltrazione. Gancio: la cassa diretta al ballatoio.
 
 **64. Vaticano** · Sofia — Il segno: croce con l'ottava punta cancellata. Gancio: la portano su, nella cupola.
 
