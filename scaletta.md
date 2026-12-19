@@ -150,7 +150,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **68. La regia** · Lanza · [SCRITTO] — Non commuta il segnale; gli sparano; muore. Gancio: «Ditegli che mi dispiace. Davvero, stavolta.»
 
-**69. Il ballatoio — LA RIVELAZIONE** · Giulio — Albani legge la testimonianza di Salomè; le ultime righe lo fermano. Gancio: spia rossa spenta; il Sacrestano con il detonatore.
+**69. Il ballatoio — LA RIVELAZIONE** · Giulio · [SCRITTO] — Albani legge la testimonianza di Salomè; le ultime righe lo fermano. Gancio: spia rossa spenta; il Sacrestano con il detonatore.
 
 **70. Il ballatoio — CLIMAX** · Giulio — Lotta sulla ringhiera con la mano ferita; l'innesco nella cassa; Albani strappa il detonatore; Gendarmeria. Gancio: sale il *Gloria*.
 
