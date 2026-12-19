@@ -126,7 +126,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **56. Via Aurelia** · Giulio · [SCRITTO] — Dalla resa alla strategia; Chiara e Valerio. Gancio: «Posso farti entrare. Non so se riuscirò a farti uscire.»
 
-**57. Roma** · Albani — Racconta a Sofia del padre sfregiato nel 1969. Gancio: «Il padre di Giulio ha sfregiato il mio. Stanotte i figli chiudono il conto.»
+**57. Roma** · Albani · [SCRITTO] — Racconta a Sofia del padre sfregiato nel 1969. Gancio: «Il padre di Giulio ha sfregiato il mio. Stanotte i figli chiudono il conto.»
 
 **58. Istituto Centrale per il Restauro** · Giulio — Scansione multispettrale; la riga di Caravaggio nel margine. Gancio: una volante sotto la finestra.
 
