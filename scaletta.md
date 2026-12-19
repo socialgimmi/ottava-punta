@@ -152,7 +152,7 @@ Arturo aspetta sotto la pioggia, vede arrivare il furgone, l'uomo con la chiave 
 
 **69. Il ballatoio — LA RIVELAZIONE** · Giulio · [SCRITTO] — Albani legge la testimonianza di Salomè; le ultime righe lo fermano. Gancio: spia rossa spenta; il Sacrestano con il detonatore.
 
-**70. Il ballatoio — CLIMAX** · Giulio — Lotta sulla ringhiera con la mano ferita; l'innesco nella cassa; Albani strappa il detonatore; Gendarmeria. Gancio: sale il *Gloria*.
+**70. Il ballatoio — CLIMAX** · Giulio · [SCRITTO] — Lotta sulla ringhiera con la mano ferita; l'innesco nella cassa; Albani strappa il detonatore; Gendarmeria. Gancio: sale il *Gloria*.
 
 **71. Vaticano, notte di Natale** · Giulio — Le ultime parole di Lanza raccolte da Valerio e il suo telefono scagionano Giulio; Albani arrestato. Gancio: «E adesso, che cosa vuole farne?»
 
